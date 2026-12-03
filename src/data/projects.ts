@@ -813,7 +813,7 @@ const projectsData: Project[] = [
     latitude: 18.5601,
     longitude: -68.3725,
     area: "—",
-    category: "hospitality",
+    category: "residential",
     images: [
       "/projects/punta-cana/ChatGPT_Image_19_ago_2026__12_27_47_a.m.__1_.png",
       "/projects/punta-cana/ChatGPT_Image_19_ago_2026__12_27_48_a.m.__5_.png",

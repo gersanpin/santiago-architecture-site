@@ -55,7 +55,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: `${siteConfig.url}/${locale}${path}`,
         changeFrequency: "monthly",
         priority: 0.6,
-        images: project.images.map((image) => `${siteConfig.url}${image}`),
+        images: project.images
+          .filter((image) => image.startsWith("/"))
+          .map((image) => encodeURI(`${siteConfig.url}${image}`)),
         alternates: {
           languages: {
             en: `${siteConfig.url}/en${path}`,
