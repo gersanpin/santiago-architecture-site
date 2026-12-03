@@ -44,8 +44,9 @@ next-env.d.ts
 # OpenNext
 .open-next
 
-# Local selected-works PDF. Too large for git; production serves it from R2.
-/public/portfolio/*.pdf
+# Full-quality selected-works PDF. Too large for git; the site serves the
+# compressed copy in public/portfolio.
+/portfolio-original/
 
 # wrangler files
 .wrangler

@@ -4,6 +4,7 @@ import { FormEvent, useEffect, useMemo, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { InstagramLink } from "./InstagramLink";
+import { WhatsAppLink } from "./WhatsAppLink";
 import {
   createEventId,
   hasAdvertisingConsent,
@@ -798,6 +799,10 @@ function ContactMeta({ studioEmail }: { studioEmail: string }) {
         <a className={styles.email} href={`mailto:${studioEmail}`}>
           {studioEmail}
         </a>
+        <span className={styles.sep} aria-hidden="true">
+          ·
+        </span>
+        <WhatsAppLink muted large showNumber />
         <span className={styles.sep} aria-hidden="true">
           ·
         </span>

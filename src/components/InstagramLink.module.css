@@ -25,3 +25,8 @@
   width: 1.35rem;
   height: 1.35rem;
 }
+
+.withText {
+  gap: 0.45rem;
+  font-size: 0.95rem;
+}

@@ -6,6 +6,7 @@ import { siteConfig } from "@/lib/site";
 import { isAdLandingPath } from "@/lib/landing-pages";
 import { OPEN_CONSENT_PREFERENCES_EVENT } from "@/lib/analytics";
 import { InstagramLink } from "./InstagramLink";
+import { WhatsAppLink } from "./WhatsAppLink";
 import styles from "./SiteFooter.module.css";
 
 type Props = {
@@ -31,6 +32,7 @@ export function SiteFooter({ portfolio }: Props) {
           <a className={styles.email} href={`mailto:${siteConfig.email}`}>
             {siteConfig.email}
           </a>
+          <WhatsAppLink muted />
           <Link className={styles.footerAction} href="/privacy">
             {t("privacy")}
           </Link>
@@ -57,6 +59,7 @@ export function SiteFooter({ portfolio }: Props) {
           <a className={styles.email} href={`mailto:${siteConfig.email}`}>
             {siteConfig.email}
           </a>
+          <WhatsAppLink muted />
           <InstagramLink muted />
           <Link className={styles.footerAction} href="/privacy">
             {t("privacy")}

@@ -11,11 +11,17 @@ export const siteConfig = {
     handle: "Santiago.architecture",
     url: "https://www.instagram.com/santiago.architecture/",
   },
+  /** Public WhatsApp number, with country code. */
+  whatsapp: {
+    display: "+52 55 8335 8297",
+    url: "https://wa.me/525583358297",
+  },
   /** Optional booking page (Calendly, Cal.com, etc.). */
   meetingUrl: process.env.NEXT_PUBLIC_MEETING_URL ?? "",
   /**
-   * Selected-works PDF. Activate both download links by placing the file at
+   * Selected-works PDF, served from
    * public/portfolio/santiago-architecture-selected-works-2026.pdf
+   * Keep it under 25 MiB: Cloudflare rejects larger static files.
    */
   portfolio: {
     href: "/portfolio/santiago-architecture-selected-works-2026.pdf",

@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { InstagramLink } from "./InstagramLink";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { WhatsAppLink } from "./WhatsAppLink";
 import { isAdLandingPath } from "@/lib/landing-pages";
 import styles from "./SiteHeader.module.css";
 
@@ -46,6 +47,7 @@ export function SiteHeader() {
             })}
           </nav>
           <div className={styles.desktopTools}>
+            <WhatsAppLink className={styles.socialDesktop} muted />
             <InstagramLink className={styles.socialDesktop} muted />
             <Suspense fallback={null}>
               <LanguageSwitcher className={styles.langDesktop} />
@@ -54,6 +56,7 @@ export function SiteHeader() {
         </div>
 
         <div className={styles.mobileActions}>
+          <WhatsAppLink className={styles.socialMobile} muted />
           <InstagramLink className={styles.socialMobile} muted />
           <button
             type="button"
@@ -83,6 +86,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <div className={styles.mobileTools}>
+          <WhatsAppLink muted large />
           <InstagramLink muted large />
           <Suspense fallback={null}>
             <LanguageSwitcher />
