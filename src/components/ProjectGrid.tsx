@@ -121,6 +121,8 @@ function ProjectTile({
   const pool = getImagePool(project, shape);
   const name = getLocalized(project.name, locale);
   const place = formatPlace(project, locale);
+  const typology = t(`typologies.${project.category}`);
+  const alt = place ? `${name} — ${typology}, ${place}` : `${name} — ${typology}`;
   const { style: pushStyle, handlers: pushHandlers } = usePushFromPointer({
     maxTilt: 12,
   });
@@ -159,7 +161,7 @@ function ProjectTile({
             <Image
               key={src}
               src={src}
-              alt={place ? `${name} — ${place}` : name}
+              alt={alt}
               fill
               sizes={sizes}
               quality={IMAGE_QUALITY}

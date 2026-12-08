@@ -93,7 +93,7 @@ const projectsData: Project[] = [
     year: 2024,
     latitude: 10.471,
     longitude: -84.645,
-    area: "85 m²",
+    area: "—",
     category: "residential",
     categories: ["tinyLiving"],
     images: [
@@ -122,8 +122,8 @@ const projectsData: Project[] = [
       es: "Costa Rica",
     },
     description: {
-      en: "A two-level prefabricated retreat of 85 m² with curved roofs and warm wood, transported as separate upper and lower modules and assembled on site.",
-      es: "Un refugio prefabricado de dos niveles y 85 m² con cubiertas curvas y madera cálida, transportado en dos módulos —superior e inferior— y ensamblado en sitio.",
+      en: "A two-level prefabricated retreat with curved roofs and warm wood, transported as separate upper and lower modules and assembled on site.",
+      es: "Un refugio prefabricado de dos niveles con cubiertas curvas y madera cálida, transportado en dos módulos —superior e inferior— y ensamblado en sitio.",
     },
     seoTitle: {
       en: "Tiny Home Costa Rica",
@@ -139,7 +139,7 @@ const projectsData: Project[] = [
     year: 2025,
     latitude: 10.6342,
     longitude: -85.4377,
-    area: "42 m²",
+    area: "—",
     category: "residential",
     categories: ["tinyLiving"],
     images: [
@@ -167,8 +167,8 @@ const projectsData: Project[] = [
       es: "Costa Rica",
     },
     description: {
-      en: "A compact one-bedroom home of 42 m² under a curved timber roof, designed as a modular system that can grow over time by adding more rooms.",
-      es: "Una vivienda compacta de una recámara y 42 m² bajo una cubierta de madera curva, diseñada como un sistema modular que puede crecer con el tiempo al añadir más habitaciones.",
+      en: "A compact one-bedroom home under a curved timber roof, designed as a modular system that can grow over time by adding more rooms.",
+      es: "Una vivienda compacta de una recámara bajo una cubierta de madera curva, diseñada como un sistema modular que puede crecer con el tiempo al añadir más habitaciones.",
     },
     seoTitle: {
       en: "Tiny Home 1 Bedroom",
@@ -184,7 +184,7 @@ const projectsData: Project[] = [
     year: 2025,
     latitude: 9.9765,
     longitude: -84.8384,
-    area: "28 m²",
+    area: "—",
     category: "residential",
     categories: ["tinyLiving"],
     images: [
@@ -206,16 +206,16 @@ const projectsData: Project[] = [
       es: "Costa Rica",
     },
     description: {
-      en: "A 28 m² prefabricated studio with a curved timber roof — the most compact unit in the series, sized for essential living.",
-      es: "Un estudio prefabricado de 28 m² con cubierta de madera curva — la unidad más compacta de la serie, dimensionada para lo esencial.",
+      en: "A prefabricated studio with a curved timber roof — the most compact unit in the series, sized for essential living.",
+      es: "Un estudio prefabricado con cubierta de madera curva — la unidad más compacta de la serie, dimensionada para lo esencial.",
     },
     seoTitle: {
       en: "Tiny House Costa Rica",
       es: "Tiny House Costa Rica",
     },
     seoDescription: {
-      en: "Tiny House Costa Rica — compact prefabricated tiny house architecture: a 28 m² studio with a curved timber roof.",
-      es: "Tiny House Costa Rica — arquitectura de tiny house prefabricada y compacta: un estudio de 28 m² con cubierta de madera curva.",
+      en: "Tiny House Costa Rica — compact prefabricated tiny house architecture: a compact studio with a curved timber roof.",
+      es: "Tiny House Costa Rica — arquitectura de tiny house prefabricada y compacta: un estudio compacto con cubierta de madera curva.",
     },
   },
   {
@@ -223,7 +223,7 @@ const projectsData: Project[] = [
     year: 2026,
     latitude: 21.1619,
     longitude: -86.8515,
-    area: "550 m²",
+    area: "—",
     category: "residential",
     images: [
       "/projects/casa-manglar/01.png",
@@ -277,7 +277,7 @@ const projectsData: Project[] = [
     year: 2025,
     latitude: 20.2119,
     longitude: -87.4653,
-    area: "12 ha",
+    area: "—",
     category: "masterplan",
     images: [
       "/projects/el-eden-tulum/01.png",
@@ -371,7 +371,7 @@ const projectsData: Project[] = [
     year: 2024,
     latitude: 21.1658,
     longitude: -90.0315,
-    area: "420 m²",
+    area: "—",
     category: "residential",
     images: [
       "/projects/casa-sisal/00.png",
@@ -418,7 +418,7 @@ const projectsData: Project[] = [
     year: 2024,
     latitude: 21.079,
     longitude: -86.851,
-    area: "65 m²",
+    area: "—",
     category: "pavilion",
     images: [
       "/projects/hexodome-cancun/01.png",
@@ -458,7 +458,7 @@ const projectsData: Project[] = [
     year: 2025,
     latitude: 36.7213,
     longitude: -4.4214,
-    area: "32 m²",
+    area: "—",
     category: "residential",
     categories: ["tinyLiving"],
     images: [
@@ -483,16 +483,16 @@ const projectsData: Project[] = [
       es: "España",
     },
     description: {
-      en: "A 32 m² tiny home defined by a curved white shell, designed to be towed by car and relocated to a new site.",
-      es: "Una tiny home de 32 m² definida por un cascarón blanco curvo, diseñada para ser remolcada por un automóvil y trasladada a otro lugar.",
+      en: "A tiny home defined by a curved white shell, designed to be towed by car and relocated to a new site.",
+      es: "Una tiny home definida por un cascarón blanco curvo, diseñada para ser remolcada por un automóvil y trasladada a otro lugar.",
     },
     seoTitle: {
       en: "Tiny Home Spain",
       es: "Tiny Home Spain",
     },
     seoDescription: {
-      en: "Tiny Home Spain — compact tiny house architecture for a towable 32 m² dwelling with a curved white shell.",
-      es: "Tiny Home Spain — arquitectura de tiny house compacta para una vivienda remolcable de 32 m² con cascarón blanco curvo.",
+      en: "Tiny Home Spain — compact tiny house architecture for a towable dwelling with a curved white shell.",
+      es: "Tiny Home Spain — arquitectura de tiny house compacta para una vivienda remolcable con cascarón blanco curvo.",
     },
   },
   {
@@ -500,7 +500,7 @@ const projectsData: Project[] = [
     year: 2024,
     latitude: 9.974,
     longitude: -85.649,
-    area: "180 m²",
+    area: "—",
     category: "residential",
     images: [
       "/projects/casa-nosara/01.png",
@@ -537,7 +537,7 @@ const projectsData: Project[] = [
     year: 2024,
     latitude: 9.981,
     longitude: -85.661,
-    area: "320 m²",
+    area: "—",
     category: "hospitality",
     images: ["/projects/restaurante-nosara/01.png"],
     portraitImages: ["/projects/restaurante-nosara/01.png"],
@@ -572,7 +572,7 @@ const projectsData: Project[] = [
     year: 2024,
     latitude: 9.986,
     longitude: -85.654,
-    area: "260 m²",
+    area: "—",
     category: "residential",
     images: [
       "/projects/villa-nosara/01.png",
@@ -616,7 +616,7 @@ const projectsData: Project[] = [
     year: 2017,
     latitude: 19.4326,
     longitude: -99.1332,
-    area: "480 m²",
+    area: "—",
     category: "workplace",
     images: [
       "/projects/oficinas-mountain-nazca/01.png",
@@ -679,7 +679,7 @@ const projectsData: Project[] = [
     year: 2023,
     latitude: 20.178,
     longitude: -87.455,
-    area: "95 m²",
+    area: "—",
     category: "residential",
     categories: ["tinyLiving"],
     images: [
@@ -973,7 +973,7 @@ const projectsData: Project[] = [
     year: 2026,
     latitude: 20.195,
     longitude: -87.448,
-    area: "380 m²",
+    area: "—",
     category: "residential",
     images: [
       "/projects/jungle-house-tulum/01.png",

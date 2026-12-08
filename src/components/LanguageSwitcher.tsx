@@ -4,6 +4,8 @@ import { useLocale } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
+import { translateLocationPath } from "@/lib/location-pages";
+import { translateBlogPath } from "@/lib/blog-slugs";
 import styles from "./LanguageSwitcher.module.css";
 
 type Props = {
@@ -19,7 +21,11 @@ export function LanguageSwitcher({ className }: Props) {
   function switchLocale(nextLocale: Locale) {
     if (nextLocale === locale) return;
     const query = searchParams.toString();
-    const href = query ? `${pathname}?${query}` : pathname;
+    const path = translateBlogPath(
+      translateLocationPath(pathname, nextLocale),
+      nextLocale,
+    );
+    const href = query ? `${path}?${query}` : path;
     router.replace(href, { locale: nextLocale });
   }
 

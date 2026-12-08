@@ -38,7 +38,8 @@
     "services": "Services",
     "contact": "Contact",
     "menu": "Menu",
-    "close": "Close"
+    "close": "Close",
+    "blog": "Blog"
   },
   "Home": {
     "brand": "Santiago Architecture",
@@ -360,6 +361,113 @@
     "rights": "All rights reserved.",
     "portfolio": "Portfolio PDF",
     "privacy": "Privacy & Cookies",
-    "cookiePreferences": "Cookie preferences"
+    "cookiePreferences": "Cookie preferences",
+    "tulum": "Architect in Tulum",
+    "costaRica": "Architect in Costa Rica"
+  },
+  "LocationPages": {
+    "projectsTitle": "Projects in the region",
+    "approachLabel": "Our approach",
+    "faqTitle": "Frequently asked questions",
+    "formTitle": "Tell us about your site",
+    "formLead": "Share the location, the size of the site, and your idea for the project. We will review it and reply by email.",
+    "viewProject": "View project",
+    "home": "Home",
+    "tulum": {
+      "metaTitle": "Architect in Tulum — Santiago Architecture",
+      "metaDescription": "Architect Gerardo Santiago Pineda designs residences, villas, cabins, and developments in Tulum and the Yucatán Peninsula, with organic architecture integrated with the jungle.",
+      "eyebrow": "Tulum · Riviera Maya · Yucatán",
+      "title": "Architect in Tulum",
+      "lead": "Santiago Architecture, the studio of architect Gerardo Santiago Pineda, designs residences, villas, cabins, masterplans, and developments in Tulum and the Yucatán Peninsula, with organic architecture integrated with the jungle and the coast.",
+      "cta": "Tell us about your site",
+      "introTitle": "Architecture for the jungle and coast of the Mexican Caribbean",
+      "intro": [
+        "We have worked for years in Tulum, the Riviera Maya, and the Yucatán Peninsula, on projects of very different scales: residences, villas, cabins, residential buildings, masterplans, shopping centers, and real estate developments.",
+        "Every project starts from its site: the existing vegetation, shade, breeze, and tropical light. We work with regional materials —such as chukum, thatch, timber, and stone— and with curved geometries that blend into the landscape."
+      ],
+      "points": [
+        {
+          "title": "Studying the place",
+          "body": "Before designing, we study the site: its vegetation, orientation, sun, breeze, and the way it is lived in. The architecture adapts to its surroundings, not the other way around."
+        },
+        {
+          "title": "Regional materials",
+          "body": "Chukum, stone, timber, and thatch: materials that belong to the place and give each project its own identity."
+        },
+        {
+          "title": "From concept to construction",
+          "body": "We can handle the architectural design only, or carry the project through to construction with our Design + Build service."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you also design real estate developments in Tulum?",
+          "a": "Yes. Beyond residences and villas, we work with developers and investors on masterplans, real estate developments, and commercial projects."
+        },
+        {
+          "q": "Do you work with clients who don't live in Mexico?",
+          "a": "Yes. We are an international studio and work in English and Spanish with private clients, developers, and investors."
+        },
+        {
+          "q": "How do I start a project in Tulum?",
+          "a": "Write to us through the form on this page, on WhatsApp, or by email, with the location of your site, its size, and your idea for the project. From there we talk through the next steps."
+        }
+      ]
+    },
+    "costaRica": {
+      "metaTitle": "Architect in Costa Rica — Santiago Architecture",
+      "metaDescription": "Architect Gerardo Santiago Pineda designs villas, residences, prefabricated tiny homes, and hospitality projects in Costa Rica, with organic architecture integrated with the tropical landscape.",
+      "eyebrow": "Nosara · Costa Rica",
+      "title": "Architect in Costa Rica",
+      "lead": "Santiago Architecture, the studio of architect Gerardo Santiago Pineda, designs eco-villages, villas, cabins, tiny homes, masterplans, and hospitality projects in Costa Rica, with organic architecture integrated with the tropical landscape.",
+      "cta": "Tell us about your site",
+      "introTitle": "Architecture for the Costa Rican tropics",
+      "intro": [
+        "We have worked in Costa Rica on projects of different scales: eco-villages, villas, cabins, tiny homes, masterplans, and hospitality projects.",
+        "Every project starts from its site: the existing trees, the topography, and the tropical climate. We use local materials —stone, adobe, palm thatch, and timber— and curved geometries that blend into the jungle."
+      ],
+      "points": [
+        {
+          "title": "Architecture among the trees",
+          "body": "Volumes that keep the existing trees and paths that follow the topography, so the architecture blends into the jungle instead of imposing on it."
+        },
+        {
+          "title": "Prefabricated tiny homes",
+          "body": "A series of compact homes prefabricated in modules and assembled on site; some are designed to grow over time."
+        },
+        {
+          "title": "Hospitality and wellness",
+          "body": "Spas, restaurants, and pavilions where architecture, landscape, and experience form a single vision."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you design tiny homes or prefab houses in Costa Rica?",
+          "a": "Yes. We designed a series of prefabricated tiny homes in different sizes, from a compact studio to a two-level retreat, built in modules and assembled on site. Some are designed to grow over time with more rooms."
+        },
+        {
+          "q": "Do you work with foreign clients who want to build in Costa Rica?",
+          "a": "Yes. We are an international studio and work in English and Spanish with private clients, developers, and investors."
+        },
+        {
+          "q": "How do I start a project in Costa Rica?",
+          "a": "Write to us through the form on this page, on WhatsApp, or by email, with the location of your site, its size, and your idea for the project. From there we talk through the next steps."
+        }
+      ]
+    }
+  },
+  "Blog": {
+    "title": "Blog",
+    "metaTitle": "Blog on organic architecture and natural building",
+    "metaDescription": "Articles on organic architecture, natural building, chukum, ferrocement, eco-villages, and how to design and build in the jungle and the tropics.",
+    "lead": "Ideas, materials, and techniques for architecture that grows from its place.",
+    "readMore": "Read article →",
+    "home": "Home",
+    "by": "By Santiago Architecture",
+    "allPosts": "← All articles",
+    "ctaTitle": "Thinking about a project?",
+    "ctaBody": "Tell us about your site and your idea. Let's talk about how to make it real.",
+    "cta": "Start a project →",
+    "minutes": "{minutes} min read"
   }
 }

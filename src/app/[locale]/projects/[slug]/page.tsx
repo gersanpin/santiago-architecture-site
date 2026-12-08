@@ -19,6 +19,7 @@ import {
 } from "@/components/StructuredData";
 import { IMAGE_QUALITY, IMAGE_UNOPTIMIZED } from "@/lib/images";
 import { buildMetadata } from "@/lib/seo";
+import { siteConfig } from "@/lib/site";
 import type { Locale } from "@/i18n/routing";
 import styles from "./page.module.css";
 
@@ -77,10 +78,42 @@ export default async function ProjectDetailPage({ params }: Props) {
   const nextPlace = next ? formatPlace(next, lang) : null;
   const nextImage = next?.images[0] ?? null;
   const place = formatPlace(project, lang);
-  const galleryAlt = place ? `${name} — ${place}` : name;
+  const typology = t(`typologies.${project.category}`);
+  const galleryAlt = place
+    ? `${name} — ${typology}, ${place}`
+    : `${name} — ${typology}`;
+
+  // Only facts already in the project file: no invented details.
+  const city = getLocalized(project.city, "en").trim();
+  const projectData = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "@id": `${siteConfig.url}/${locale}/projects/${slug}#project`,
+    name,
+    description: getLocalized(project.description, lang),
+    genre: typology,
+    url: `${siteConfig.url}/${locale}/projects/${slug}`,
+    inLanguage: locale,
+    ...(project.year ? { dateCreated: String(project.year) } : {}),
+    image: project.images
+      .filter((image) => image.startsWith("/"))
+      .map((image) => encodeURI(`${siteConfig.url}${image}`)),
+    creator: { "@id": `${siteConfig.url}/#organization` },
+    ...(credit ? { creditText: credit } : {}),
+    locationCreated: {
+      "@type": "Place",
+      name: place || getLocalized(project.country, lang),
+      address: {
+        "@type": "PostalAddress",
+        ...(city ? { addressLocality: city } : {}),
+        addressCountry: getLocalized(project.country, "en"),
+      },
+    },
+  };
 
   return (
     <article className={styles.article}>
+      <StructuredData data={projectData} />
       <StructuredData
         data={buildBreadcrumbStructuredData([
           { name: t("home"), path: `/${locale}` },

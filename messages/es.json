@@ -38,7 +38,8 @@
     "services": "Servicios",
     "contact": "Contacto",
     "menu": "Menú",
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "blog": "Blog"
   },
   "Home": {
     "brand": "Santiago Architecture",
@@ -360,6 +361,113 @@
     "rights": "Todos los derechos reservados.",
     "portfolio": "Portfolio PDF",
     "privacy": "Privacidad y Cookies",
-    "cookiePreferences": "Preferencias de cookies"
+    "cookiePreferences": "Preferencias de cookies",
+    "tulum": "Arquitecto en Tulum",
+    "costaRica": "Arquitecto en Costa Rica"
+  },
+  "LocationPages": {
+    "projectsTitle": "Proyectos en la región",
+    "approachLabel": "Nuestro enfoque",
+    "faqTitle": "Preguntas frecuentes",
+    "formTitle": "Cuéntanos sobre tu terreno",
+    "formLead": "Comparte la ubicación, el tamaño del terreno y la idea del proyecto. Revisaremos la información y responderemos por correo.",
+    "viewProject": "Ver proyecto",
+    "home": "Inicio",
+    "tulum": {
+      "metaTitle": "Arquitecto en Tulum — Santiago Architecture",
+      "metaDescription": "El arquitecto Gerardo Santiago Pineda diseña residencias, villas, cabañas y desarrollos en Tulum y la península de Yucatán, con arquitectura orgánica integrada a la selva.",
+      "eyebrow": "Tulum · Riviera Maya · Yucatán",
+      "title": "Arquitecto en Tulum",
+      "lead": "Santiago Architecture, el estudio del arquitecto Gerardo Santiago Pineda, diseña residencias, villas, cabañas, planes maestros y desarrollos en Tulum y la península de Yucatán, con una arquitectura orgánica integrada a la selva y a la costa.",
+      "cta": "Cuéntanos sobre tu terreno",
+      "introTitle": "Arquitectura para la selva y la costa del Caribe mexicano",
+      "intro": [
+        "Hemos trabajado durante años en Tulum, la Riviera Maya y la península de Yucatán, en proyectos de muy distintas escalas: residencias, villas, cabañas, edificios residenciales, planes maestros, centros comerciales y desarrollos inmobiliarios.",
+        "Cada proyecto parte de su sitio: la vegetación existente, la sombra, la brisa y la luz tropical. Trabajamos con materiales de la región —como el chukum, la paja, la madera y la piedra— y con geometrías curvas que se integran al paisaje."
+      ],
+      "points": [
+        {
+          "title": "Estudiar el lugar",
+          "body": "Antes de diseñar, estudiamos el terreno: su vegetación, la orientación, el sol, la brisa y la forma en que se habita. La arquitectura se adapta al entorno, no al revés."
+        },
+        {
+          "title": "Materiales de la región",
+          "body": "Chukum, piedra, madera y paja: materiales que pertenecen al lugar y dan a cada proyecto una identidad propia."
+        },
+        {
+          "title": "Del concepto a la obra",
+          "body": "Podemos encargarnos solo del diseño arquitectónico o acompañar el proyecto hasta su construcción con nuestro servicio de Diseño + Construcción."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿También diseñan desarrollos inmobiliarios en Tulum?",
+          "a": "Sí. Además de residencias y villas, trabajamos con desarrolladores e inversionistas en planes maestros, desarrollos inmobiliarios y proyectos comerciales."
+        },
+        {
+          "q": "¿Trabajan con clientes que no viven en México?",
+          "a": "Sí. Somos un estudio internacional y trabajamos en español e inglés con clientes privados, desarrolladores e inversionistas."
+        },
+        {
+          "q": "¿Cómo empiezo un proyecto en Tulum?",
+          "a": "Escríbenos desde el formulario de esta página, por WhatsApp o por correo, con la ubicación de tu terreno, su tamaño y la idea del proyecto. A partir de ahí conversamos sobre los siguientes pasos."
+        }
+      ]
+    },
+    "costaRica": {
+      "metaTitle": "Arquitecto en Costa Rica — Santiago Architecture",
+      "metaDescription": "El arquitecto Gerardo Santiago Pineda diseña villas, residencias, tiny homes prefabricadas y proyectos de hospitalidad en Costa Rica, con arquitectura orgánica integrada al paisaje tropical.",
+      "eyebrow": "Nosara · Costa Rica",
+      "title": "Arquitecto en Costa Rica",
+      "lead": "Santiago Architecture, el estudio del arquitecto Gerardo Santiago Pineda, diseña ecoaldeas, villas, cabañas, tiny homes, planes maestros y proyectos de hospitalidad en Costa Rica, con una arquitectura orgánica integrada al paisaje tropical.",
+      "cta": "Cuéntanos sobre tu terreno",
+      "introTitle": "Arquitectura para el trópico costarricense",
+      "intro": [
+        "Hemos trabajado en Costa Rica en proyectos de distintas escalas: ecoaldeas, villas, cabañas, tiny homes, planes maestros y proyectos de hospitalidad.",
+        "Cada proyecto parte de su terreno: los árboles existentes, la topografía y el clima tropical. Usamos materiales locales —piedra, adobe, paja de palma y madera— y geometrías curvas que se integran a la selva."
+      ],
+      "points": [
+        {
+          "title": "Arquitectura entre los árboles",
+          "body": "Volúmenes que conservan los árboles existentes y recorridos que se adaptan a la topografía, para que la arquitectura se integre a la selva en lugar de imponerse a ella."
+        },
+        {
+          "title": "Tiny homes prefabricadas",
+          "body": "Una serie de viviendas compactas prefabricadas en módulos y ensambladas en sitio; algunas están pensadas para crecer con el tiempo."
+        },
+        {
+          "title": "Hospitalidad y bienestar",
+          "body": "Spas, restaurantes y pabellones donde arquitectura, paisaje y experiencia forman una misma visión."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Diseñan tiny homes o casas prefabricadas en Costa Rica?",
+          "a": "Sí. Diseñamos una serie de tiny homes prefabricadas de distintos tamaños, desde un estudio compacto hasta un refugio de dos niveles, fabricadas en módulos y ensambladas en sitio. Algunas están pensadas para crecer con el tiempo, añadiendo más habitaciones."
+        },
+        {
+          "q": "¿Trabajan con clientes extranjeros que quieren construir en Costa Rica?",
+          "a": "Sí. Somos un estudio internacional y trabajamos en español e inglés con clientes privados, desarrolladores e inversionistas."
+        },
+        {
+          "q": "¿Cómo empiezo un proyecto en Costa Rica?",
+          "a": "Escríbenos desde el formulario de esta página, por WhatsApp o por correo, con la ubicación de tu terreno, su tamaño y la idea del proyecto. A partir de ahí conversamos sobre los siguientes pasos."
+        }
+      ]
+    }
+  },
+  "Blog": {
+    "title": "Blog",
+    "metaTitle": "Blog de arquitectura orgánica y bioconstrucción",
+    "metaDescription": "Artículos sobre arquitectura orgánica, bioconstrucción, chukum, ferrocemento, ecoaldeas y cómo diseñar y construir en la selva y el trópico.",
+    "lead": "Ideas, materiales y técnicas para una arquitectura que nace del lugar.",
+    "readMore": "Leer artículo →",
+    "home": "Inicio",
+    "by": "Por Santiago Architecture",
+    "allPosts": "← Todos los artículos",
+    "ctaTitle": "¿Estás pensando en un proyecto?",
+    "ctaBody": "Cuéntanos sobre tu terreno y tu idea. Conversemos sobre cómo llevarla a la realidad.",
+    "cta": "Iniciar un proyecto →",
+    "minutes": "{minutes} min de lectura"
   }
 }

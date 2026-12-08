@@ -1,12 +1,17 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AdLandingPage } from "@/components/AdLandingPage";
+import { LocationPage } from "@/components/LocationPage";
 import { getProjectBySlug } from "@/data/projects";
 import {
   getLandingAlternates,
   getLandingPage,
   getLandingStaticParams,
 } from "@/lib/landing-pages";
+import {
+  getLocationPage,
+  getLocationStaticParams,
+} from "@/lib/location-pages";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 import type { Locale } from "@/i18n/routing";
@@ -16,11 +21,41 @@ type Props = {
 };
 
 export function generateStaticParams() {
-  return getLandingStaticParams();
+  return [...getLandingStaticParams(), ...getLocationStaticParams()];
 }
+
+const absolute = (path: string) => `${siteConfig.url}${path}`;
 
 export async function generateMetadata({ params }: Props) {
   const { locale, landingSlug } = await params;
+
+  // "Architect in <place>" pages: indexed, with their own hreflang pair.
+  const location = getLocationPage(locale, landingSlug);
+  if (location) {
+    const t = await getTranslations({ locale, namespace: "LocationPages" });
+    const project = getProjectBySlug(location.projectSlugs[0]);
+    const pathname = `/${locale}/${landingSlug}`;
+    const metadata = buildMetadata({
+      locale: locale as Locale,
+      pathname,
+      title: t(`${location.key}.metaTitle`),
+      description: t(`${location.key}.metaDescription`),
+      image: project?.images[0],
+      absoluteTitle: true,
+    });
+    return {
+      ...metadata,
+      alternates: {
+        canonical: absolute(pathname),
+        languages: {
+          en: absolute(`/en/${location.slugs.en}`),
+          es: absolute(`/es/${location.slugs.es}`),
+          "x-default": absolute(`/en/${location.slugs.en}`),
+        },
+      },
+    };
+  }
+
   const config = getLandingPage(locale, landingSlug);
   if (!config) return {};
 
@@ -44,7 +79,6 @@ export async function generateMetadata({ params }: Props) {
     absoluteTitle: true,
   });
   const alternates = getLandingAlternates(config.kind);
-  const absolute = (path: string) => `${siteConfig.url}${path}`;
 
   return {
     ...metadata,
@@ -69,10 +103,15 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function LandingPage({ params }: Props) {
   const { locale, landingSlug } = await params;
+  setRequestLocale(locale);
+
+  const location = getLocationPage(locale, landingSlug);
+  if (location) {
+    return <LocationPage config={location} locale={locale as Locale} />;
+  }
+
   const config = getLandingPage(locale, landingSlug);
   if (!config) notFound();
-
-  setRequestLocale(locale);
 
   return <AdLandingPage config={config} studioEmail={siteConfig.email} />;
 }

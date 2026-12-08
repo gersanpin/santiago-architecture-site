@@ -1,5 +1,6 @@
 import { siteConfig } from "@/lib/site";
 import { formatProjectFacts, getLocalized, projects } from "@/data/projects";
+import { getBlogPosts, getBlogSlug } from "@/data/blog";
 
 /**
  * /llms.txt — a plain-text summary of the studio for AI assistants
@@ -18,6 +19,11 @@ export function GET() {
     const facts = formatProjectFacts(p, "en");
     return `- [${getLocalized(p.name, "en")}](${url}/en/projects/${p.slug}): ${facts}. ${getLocalized(p.seoDescription, "en")}`;
   });
+
+  const blogLines = getBlogPosts().map(
+    (post) =>
+      `- [${post.title.en}](${url}/en/blog/${getBlogSlug(post.id, "en")}): ${post.description.en}`,
+  );
 
   const text = `# ${siteConfig.name}
 
@@ -46,7 +52,13 @@ Projects in: ${countries.join(", ")}.
 - [Services](${url}/en/services)
 - [Projects](${url}/en/projects)
 - [Contact](${url}/en/contact)
+- [Architect in Tulum](${url}/en/architect-tulum): projects and approach in Tulum, the Riviera Maya, and Yucatán
+- [Architect in Costa Rica](${url}/en/architect-costa-rica): villas, residences, prefab tiny homes, and hospitality in Costa Rica
 - Spanish version: ${url}/es
+
+## Blog
+
+${blogLines.join("\n")}
 
 ## Projects
 

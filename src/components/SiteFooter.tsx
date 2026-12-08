@@ -1,9 +1,11 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
+import type { Locale } from "@/i18n/routing";
 import { siteConfig } from "@/lib/site";
 import { isAdLandingPath } from "@/lib/landing-pages";
+import { locationPages } from "@/lib/location-pages";
 import { OPEN_CONSENT_PREFERENCES_EVENT } from "@/lib/analytics";
 import { InstagramLink } from "./InstagramLink";
 import { WhatsAppLink } from "./WhatsAppLink";
@@ -15,6 +17,7 @@ type Props = {
 
 export function SiteFooter({ portfolio }: Props) {
   const t = useTranslations("Footer");
+  const locale = useLocale() as Locale;
   const pathname = usePathname();
   const year = new Date().getFullYear();
   const isLanding = isAdLandingPath(pathname);
@@ -61,6 +64,15 @@ export function SiteFooter({ portfolio }: Props) {
           </a>
           <WhatsAppLink muted />
           <InstagramLink muted />
+          {locationPages.map((page) => (
+            <Link
+              key={page.key}
+              className={styles.footerAction}
+              href={`/${page.slugs[locale]}`}
+            >
+              {t(page.key)}
+            </Link>
+          ))}
           <Link className={styles.footerAction} href="/privacy">
             {t("privacy")}
           </Link>

@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "images:upscale": "node scripts/upscale-project-images.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "prepare:cf-assets": "node scripts/prepare-cloudflare-assets.mjs",
     "preview": "opennextjs-cloudflare build && node scripts/prepare-cloudflare-assets.mjs && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && node scripts/prepare-cloudflare-assets.mjs && opennextjs-cloudflare deploy",

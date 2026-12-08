@@ -2,12 +2,16 @@ import type { MetadataRoute } from "next";
 import { projects } from "@/data/projects";
 import { PROJECT_FILTERS } from "@/lib/project-filters";
 import { siteConfig } from "@/lib/site";
+import { locationPages } from "@/lib/location-pages";
+import { getBlogPosts } from "@/data/blog";
+import { blogSlugs } from "@/lib/blog-slugs";
 
 const staticPaths = [
   "",
   "/projects",
   "/about",
   "/services",
+  "/blog",
   "/contact",
   "/privacy",
 ];
@@ -44,6 +48,38 @@ export default function sitemap(): MetadataRoute.Sitemap {
             en: `${siteConfig.url}/en${path}`,
             es: `${siteConfig.url}/es${path}`,
             "x-default": `${siteConfig.url}/en${path}`,
+          },
+        },
+      });
+    }
+
+    for (const post of getBlogPosts()) {
+      const slugs = blogSlugs[post.id];
+      entries.push({
+        url: `${siteConfig.url}/${locale}/blog/${slugs[locale]}`,
+        lastModified: post.date,
+        changeFrequency: "yearly",
+        priority: 0.6,
+        alternates: {
+          languages: {
+            en: `${siteConfig.url}/en/blog/${slugs.en}`,
+            es: `${siteConfig.url}/es/blog/${slugs.es}`,
+            "x-default": `${siteConfig.url}/en/blog/${slugs.en}`,
+          },
+        },
+      });
+    }
+
+    for (const page of locationPages) {
+      entries.push({
+        url: `${siteConfig.url}/${locale}/${page.slugs[locale]}`,
+        changeFrequency: "monthly",
+        priority: 0.8,
+        alternates: {
+          languages: {
+            en: `${siteConfig.url}/en/${page.slugs.en}`,
+            es: `${siteConfig.url}/es/${page.slugs.es}`,
+            "x-default": `${siteConfig.url}/en/${page.slugs.en}`,
           },
         },
       });
