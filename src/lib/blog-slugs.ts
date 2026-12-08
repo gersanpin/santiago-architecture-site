@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/routing";
  * every article in the browser.
  */
 export const blogSlugs = {
+  nosara: { es: "construir-una-casa-en-nosara", en: "building-a-home-in-nosara" },
   chukum: { es: "que-es-el-chukum", en: "what-is-chukum" },
   ferrocement: { es: "ferrocemento", en: "ferrocement" },
   naturalBuilding: { es: "bioconstruccion", en: "natural-building" },
