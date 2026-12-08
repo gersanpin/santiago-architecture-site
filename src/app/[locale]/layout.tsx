@@ -61,6 +61,10 @@ export async function generateMetadata({ params }: Props) {
       siteName: siteConfig.name,
       locale: locale === "es" ? "es_ES" : "en_US",
     },
+    // Proves to Pinterest that the studio's account owns this site.
+    verification: {
+      other: { "p:domain_verify": "17437b8c256106e2b83698327d2dffe1" },
+    },
   };
 }
 
