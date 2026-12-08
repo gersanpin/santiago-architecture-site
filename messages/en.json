@@ -176,7 +176,32 @@
     },
     "doTitle": "What we do",
     "whereTitle": "Sectors",
-    "cta": "Start a project →"
+    "cta": "Start a project →",
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": {
+        "what": {
+          "q": "What kind of projects does Santiago Architecture design?",
+          "a": "We design private residences, villas, tiny homes, hotels, resorts, hospitality projects, masterplans, and real estate developments. Our focus is organic architecture integrated with the landscape."
+        },
+        "where": {
+          "q": "Which countries do you work in?",
+          "a": "We are an international studio. We have designed projects in Mexico, Costa Rica, Spain, the Dominican Republic, and Indonesia, and we work with clients in English and Spanish."
+        },
+        "build": {
+          "q": "Do you also build, or only design?",
+          "a": "Both. We can handle the architectural design only, or carry the project through to execution with our Design + Build service, coordinating the teams needed to build it."
+        },
+        "who": {
+          "q": "What kind of clients do you work with?",
+          "a": "Private clients who want their own home or villa, and developers and investors who want to turn land into a residential, hospitality, or larger-scale project."
+        },
+        "start": {
+          "q": "How do I start a project with you?",
+          "a": "Write to us through the contact form, on WhatsApp, or by email, and tell us about your site, your idea, and the type of project. From there we talk through the next steps."
+        }
+      }
+    }
   },
   "Contact": {
     "title": "Contact",

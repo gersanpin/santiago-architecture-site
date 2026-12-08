@@ -2,6 +2,10 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/Reveal";
 import { buildMetadata } from "@/lib/seo";
+import {
+  buildFaqStructuredData,
+  StructuredData,
+} from "@/components/StructuredData";
 import type { Locale } from "@/i18n/routing";
 import styles from "../content.module.css";
 
@@ -18,6 +22,8 @@ const DO_KEYS = [
 
 const WHERE_KEYS = ["residential", "hospitality", "largeScale"] as const;
 
+const FAQ_KEYS = ["what", "where", "build", "who", "start"] as const;
+
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Meta" });
@@ -33,9 +39,15 @@ export default async function ServicesPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("Services");
+  const faq = FAQ_KEYS.map((key) => ({
+    key,
+    question: t(`faq.items.${key}.q`),
+    answer: t(`faq.items.${key}.a`),
+  }));
 
   return (
     <div className={`${styles.stage} ${styles.stageScroll}`}>
+      <StructuredData data={buildFaqStructuredData(faq)} />
       <div className={`${styles.shell} ${styles.servicesShell}`}>
         <Reveal className={styles.servicesIntro}>
           <h1 className={styles.title}>{t("title")}</h1>
@@ -79,6 +91,18 @@ export default async function ServicesPage({ params }: Props) {
                   {t(`items.${item}.title`)}
                 </h3>
                 <p>{t(`items.${item}.body`)}</p>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+
+        <Reveal as="section" className={styles.serviceGroup} delay={1}>
+          <h2 className={styles.sectionLabel}>{t("faq.title")}</h2>
+          <ul className={styles.serviceList}>
+            {faq.map((item) => (
+              <li key={item.key}>
+                <h3>{item.question}</h3>
+                <p>{item.answer}</p>
               </li>
             ))}
           </ul>

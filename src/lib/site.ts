@@ -11,6 +11,12 @@ export const siteConfig = {
     handle: "Santiago.architecture",
     url: "https://www.instagram.com/santiago.architecture/",
   },
+  /**
+   * Other public profiles of the studio or of Gerardo (LinkedIn, Houzz,
+   * ArchDaily, Google Business…). Search engines and AI assistants use these
+   * links to confirm it is the same studio everywhere. Add full URLs here.
+   */
+  otherProfiles: [] as string[],
   /** Public WhatsApp number, with country code. */
   whatsapp: {
     display: "+52 55 8335 8297",

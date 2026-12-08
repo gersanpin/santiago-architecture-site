@@ -176,7 +176,32 @@
     },
     "doTitle": "Qué hacemos",
     "whereTitle": "Sectores",
-    "cta": "Iniciar un proyecto →"
+    "cta": "Iniciar un proyecto →",
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": {
+        "what": {
+          "q": "¿Qué tipo de proyectos diseña Santiago Architecture?",
+          "a": "Diseñamos residencias privadas, villas, tiny homes, hoteles, resorts, proyectos de hospitalidad, planes maestros y desarrollos inmobiliarios. Nuestro enfoque es la arquitectura orgánica integrada al paisaje."
+        },
+        "where": {
+          "q": "¿En qué países trabajan?",
+          "a": "Somos un estudio internacional. Hemos desarrollado proyectos en México, Costa Rica, España, República Dominicana e Indonesia, y trabajamos con clientes en español e inglés."
+        },
+        "build": {
+          "q": "¿También construyen o solo diseñan?",
+          "a": "Ambas cosas. Podemos encargarnos solo del diseño arquitectónico o llevar el proyecto hasta su ejecución con nuestro servicio de Diseño + Construcción, coordinando a los equipos necesarios."
+        },
+        "who": {
+          "q": "¿Con qué tipo de clientes trabajan?",
+          "a": "Con clientes privados que quieren su casa o villa, y con desarrolladores e inversionistas que buscan transformar un terreno en un proyecto residencial, de hospitalidad o de mayor escala."
+        },
+        "start": {
+          "q": "¿Cómo empiezo un proyecto con ustedes?",
+          "a": "Escríbenos desde el formulario de contacto, por WhatsApp o por correo, contándonos sobre tu terreno, tu idea y el tipo de proyecto. A partir de ahí conversamos sobre los siguientes pasos."
+        }
+      }
+    }
   },
   "Contact": {
     "title": "Contacto",

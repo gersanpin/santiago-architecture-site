@@ -1,4 +1,5 @@
 import { siteConfig } from "@/lib/site";
+import { projects } from "@/data/projects";
 
 type JsonLd = Record<string, unknown>;
 
@@ -25,9 +26,36 @@ export function StructuredData({ data }: { data: JsonLd }) {
   );
 }
 
+/** Countries where the studio has projects, from the project list. */
+function projectCountries(): string[] {
+  return Array.from(new Set(projects.map((p) => p.country.en.trim()))).filter(
+    Boolean,
+  );
+}
+
+const SPECIALTIES = [
+  "Architecture",
+  "Organic architecture",
+  "Residential architecture",
+  "Villas and private residences",
+  "Hospitality architecture",
+  "Hotels and resorts",
+  "Tiny homes",
+  "Masterplanning",
+  "Real estate development",
+  "Design and build",
+  "Landscape-integrated architecture",
+  "3D modelling",
+];
+
 export function buildSiteStructuredData(): JsonLd {
   const organizationId = `${siteConfig.url}/#organization`;
   const personId = `${siteConfig.url}/#gerardo-santiago`;
+  const profiles = [siteConfig.instagram.url, ...siteConfig.otherProfiles];
+  const areaServed = projectCountries().map((name) => ({
+    "@type": "Country",
+    name,
+  }));
 
   return {
     "@context": "https://schema.org",
@@ -41,20 +69,37 @@ export function buildSiteStructuredData(): JsonLd {
         inLanguage: ["en", "es"],
       },
       {
-        "@type": "Organization",
+        "@type": ["Organization", "ProfessionalService"],
         "@id": organizationId,
         name: siteConfig.name,
         url: siteConfig.url,
+        image: `${siteConfig.url}${siteConfig.ogImage}`,
         description:
-          "International architecture and design studio focused on organic architecture integrated with landscape, residential, hospitality, masterplanning, and development.",
+          "International architecture and design studio founded by architect Gerardo Santiago Pineda, focused on organic architecture integrated with landscape: private residences, villas, tiny homes, hotels and resorts, masterplanning, and real estate development, from concept to construction.",
         email: siteConfig.email,
-        sameAs: [siteConfig.instagram.url],
+        telephone: siteConfig.whatsapp.display,
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "customer service",
+          email: siteConfig.email,
+          telephone: siteConfig.whatsapp.display,
+          url: `${siteConfig.url}/en/contact`,
+          availableLanguage: ["English", "Spanish"],
+        },
+        areaServed,
+        knowsAbout: SPECIALTIES,
+        sameAs: profiles,
         founder: { "@id": personId },
       },
       {
         "@type": "Person",
         "@id": personId,
         name: "Gerardo Santiago Pineda",
+        jobTitle: "Architect",
+        description:
+          "Architect and founder of Santiago Architecture, an international studio for organic, landscape-integrated architecture.",
+        url: `${siteConfig.url}/en/about`,
+        knowsAbout: SPECIALTIES,
         worksFor: { "@id": organizationId },
       },
     ],
@@ -72,6 +117,20 @@ export function buildBreadcrumbStructuredData(
       position: index + 1,
       name: item.name,
       item: absoluteUrl(item.path),
+    })),
+  };
+}
+
+export function buildFaqStructuredData(
+  items: { question: string; answer: string }[],
+): JsonLd {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
     })),
   };
 }
