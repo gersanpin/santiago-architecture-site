@@ -45,12 +45,19 @@ export async function generateMetadata({ params }: Props) {
   const name = getLocalized(project.name, lang);
   const place = formatPlace(project, lang);
   const t = await getTranslations({ locale, namespace: "Projects" });
+  const seoTitle = getLocalized(project.seoTitle, lang);
+  const seoType = t(`seoTypes.${getProjectSeoType(project)}`);
+  // Add the place ("… in Nosara, Costa Rica") so searches like
+  // "architecture in Nosara" match, unless the title already names it.
+  const country = getLocalized(project.country, lang).trim();
+  const inPlace =
+    place && !(country && seoTitle.includes(country))
+      ? ` ${lang === "es" ? "en" : "in"} ${place}`
+      : "";
   return buildMetadata({
     locale: locale as Locale,
     pathname: `/${locale}/projects/${slug}`,
-    title: `${getLocalized(project.seoTitle, lang)} — ${t(
-      `seoTypes.${getProjectSeoType(project)}`,
-    )}`,
+    title: `${seoTitle} — ${seoType}${inPlace}`,
     description: getLocalized(project.seoDescription, lang),
     image: project.images[0] ?? null,
     imageAlt: place ? `${name} — ${place}` : name,

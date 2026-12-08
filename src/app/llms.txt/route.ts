@@ -52,8 +52,8 @@ Projects in: ${countries.join(", ")}.
 - [Services](${url}/en/services)
 - [Projects](${url}/en/projects)
 - [Contact](${url}/en/contact)
-- [Architect in Tulum](${url}/en/architect-tulum): projects and approach in Tulum, the Riviera Maya, and Yucatán
-- [Architect in Costa Rica](${url}/en/architect-costa-rica): villas, residences, prefab tiny homes, and hospitality in Costa Rica
+- [Architect in Tulum](${url}/en/architect-tulum): residences, villas, cabins, masterplans, and developments in Tulum and across the Yucatán Peninsula
+- [Architects in Costa Rica](${url}/en/architect-costa-rica): eco-villages, villas, cabins, prefab tiny homes, masterplans, and hospitality projects in Costa Rica, including Nosara
 - Spanish version: ${url}/es
 
 ## Blog

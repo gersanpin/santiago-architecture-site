@@ -1,7 +1,7 @@
 {
   "Meta": {
     "siteName": "Santiago Architecture",
-    "homeTitle": "Santiago Architecture — Arquitectura orgánica y estudio de diseño",
+    "homeTitle": "Santiago Architecture — Estudio de arquitectura orgánica en México y Costa Rica",
     "homeDescription": "Santiago Architecture es un estudio internacional de arquitectura orgánica integrada al paisaje para proyectos residenciales, de hospitalidad y desarrollo.",
     "projectsTitle": "Proyectos de arquitectura",
     "projectsDescription": "Proyectos residenciales, tiny houses, hospitalidad, resorts y planes maestros definidos por el paisaje, el clima y la materialidad.",
@@ -10,7 +10,7 @@
       "hospitality": "Proyectos de arquitectura de hospitalidad",
       "masterplan": "Proyectos de masterplanning y desarrollo",
       "commercial": "Proyectos comerciales y otros",
-      "tinyLiving": "Tiny Living — Tiny Homes y Viviendas Compactas"
+      "tinyLiving": "Tiny homes — Costa Rica y España"
     },
     "filterDescriptions": {
       "residential": "Arquitectura residencial, villas y casas definidas por el paisaje, el clima y la materialidad.",
@@ -375,14 +375,14 @@
     "home": "Inicio",
     "tulum": {
       "metaTitle": "Arquitecto en Tulum — Santiago Architecture",
-      "metaDescription": "El arquitecto Gerardo Santiago Pineda diseña residencias, villas, cabañas y desarrollos en Tulum y la península de Yucatán, con arquitectura orgánica integrada a la selva.",
+      "metaDescription": "El arquitecto Gerardo Santiago Pineda diseña residencias, villas, cabañas y desarrollos en Tulum y el resto de la península de Yucatán, con arquitectura orgánica integrada a la selva.",
       "eyebrow": "Tulum · Riviera Maya · Yucatán",
       "title": "Arquitecto en Tulum",
-      "lead": "Santiago Architecture, el estudio del arquitecto Gerardo Santiago Pineda, diseña residencias, villas, cabañas, planes maestros y desarrollos en Tulum y la península de Yucatán, con una arquitectura orgánica integrada a la selva y a la costa.",
+      "lead": "Santiago Architecture, el estudio del arquitecto Gerardo Santiago Pineda, diseña residencias, villas, cabañas, planes maestros y desarrollos en Tulum y el resto de la península de Yucatán, con una arquitectura orgánica integrada a la selva y a la costa.",
       "cta": "Cuéntanos sobre tu terreno",
       "introTitle": "Arquitectura para la selva y la costa del Caribe mexicano",
       "intro": [
-        "Hemos trabajado durante años en Tulum, la Riviera Maya y la península de Yucatán, en proyectos de muy distintas escalas: residencias, villas, cabañas, edificios residenciales, planes maestros, centros comerciales y desarrollos inmobiliarios.",
+        "Hemos trabajado durante años en Tulum y en otros puntos de la Riviera Maya y la península de Yucatán, en proyectos de muy distintas escalas: residencias, villas, cabañas, edificios residenciales, planes maestros, centros comerciales y desarrollos inmobiliarios.",
         "Cada proyecto parte de su sitio: la vegetación existente, la sombra, la brisa y la luz tropical. Trabajamos con materiales de la región —como el chukum, la paja, la madera y la piedra— y con geometrías curvas que se integran al paisaje."
       ],
       "points": [
@@ -415,10 +415,10 @@
       ]
     },
     "costaRica": {
-      "metaTitle": "Arquitecto en Costa Rica — Santiago Architecture",
-      "metaDescription": "El arquitecto Gerardo Santiago Pineda diseña villas, residencias, tiny homes prefabricadas y proyectos de hospitalidad en Costa Rica, con arquitectura orgánica integrada al paisaje tropical.",
+      "metaTitle": "Arquitectos en Nosara, Costa Rica — Santiago Architecture",
+      "metaDescription": "Arquitectura y diseño de casas en Nosara, Costa Rica: ecoaldeas, villas, cabañas, tiny homes prefabricadas, planes maestros y proyectos de hospitalidad, con arquitectura orgánica integrada al paisaje tropical.",
       "eyebrow": "Nosara · Costa Rica",
-      "title": "Arquitecto en Costa Rica",
+      "title": "Arquitectos en Costa Rica",
       "lead": "Santiago Architecture, el estudio del arquitecto Gerardo Santiago Pineda, diseña ecoaldeas, villas, cabañas, tiny homes, planes maestros y proyectos de hospitalidad en Costa Rica, con una arquitectura orgánica integrada al paisaje tropical.",
       "cta": "Cuéntanos sobre tu terreno",
       "introTitle": "Arquitectura para el trópico costarricense",

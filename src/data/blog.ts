@@ -48,14 +48,14 @@ const posts: BlogPost[] = [
           "Depende de la mano de obra. La calidad final varía mucho según la experiencia de quien lo aplica.",
           "No hay dos acabados iguales. El tono cambia según la mezcla, el clima y la aplicación; es parte de su encanto, pero hay que aceptarlo.",
           "Requiere mantenimiento. Como otros recubrimientos a base de cal, puede presentar fisuras finas o manchas con el tiempo, y suele sellarse y repararse por zonas.",
-          "Existen versiones industriales. Hay productos premezclados que se venden como chukum; conviene preguntar de qué están hechos, porque algunos usan cemento y se comportan distinto.",
+          "Existen versiones industriales. Hay productos premezclados que se venden como chukum; conviene preguntar de qué están hechos, porque algunos usan cemento y se comportan de forma distinta.",
         ] },
         { h2: "Dónde funciona mejor" },
         { p: "Funciona muy bien en climas cálidos, en espacios que se abren al exterior y en proyectos que buscan una relación directa con el paisaje. En albercas y zonas húmedas es donde más se aprecia su resistencia al agua, siempre que la base esté bien impermeabilizada y el aplicador conozca el material." },
         { p: "Más que un acabado, el chukum es una forma de conectar un proyecto con su lugar: un material de la región, preparado con una técnica de la región." },
       ],
       en: [
-        { p: "If you have seen photos of Tulum, you have seen chukum: walls, floors, and pools in a warm sand tone, with a soft, hand-made texture. It is not a recent trend. It is a technique of Maya origin that has returned to contemporary architecture on the Yucatán Peninsula." },
+        { p: "If you have seen photos of Tulum, you have seen chukum: walls, floors, and pools in a warm sand tone, with a soft, handmade texture. It is not a recent trend. It is a technique of Maya origin that has returned to contemporary architecture on the Yucatán Peninsula." },
         { h2: "Where it comes from" },
         { p: "Chukum is a tree native to the Yucatán Peninsula (Havardia albicans). Its bark is boiled in water for several days to obtain a dark liquid rich in resins and tannins. That liquid is mixed with lime and a fine limestone aggregate to make a water-repellent finish. The Maya used it to protect buildings and water reservoirs." },
         { h2: "Why it is so widely used today" },
@@ -91,7 +91,7 @@ const posts: BlogPost[] = [
     },
     body: {
       es: [
-        { p: "El ferrocemento es una de las técnicas más interesantes para quien busca arquitectura de formas curvas. Con capas delgadas de mortero y malla metálica se pueden construir cáscaras, cúpulas, muros ondulados y cubiertas que serían muy difíciles o caras con otros sistemas." },
+        { p: "El ferrocemento es una de las técnicas más interesantes para quien busca arquitectura de formas curvas. Con capas delgadas de mortero y malla metálica se pueden construir cáscaras, cúpulas, muros ondulados y cubiertas que serían muy difíciles o costosos de construir con otros sistemas." },
         { h2: "Qué es" },
         { p: "Es un mortero de cemento y arena reforzado con varias capas de malla metálica fina, distribuidas en todo el espesor del elemento. A menudo la malla se fija sobre un esqueleto de varillas que define la forma. El resultado es una lámina delgada, de pocos centímetros, pero resistente, porque el refuerzo está repartido en lugar de concentrado." },
         { h2: "Un poco de historia" },
@@ -129,7 +129,7 @@ const posts: BlogPost[] = [
         ] },
         { h2: "Limits and care" },
         { ul: [
-          "Labor-intensive: building up the mesh and plastering the mortar is slow, hand-made work.",
+          "Labor-intensive: building up the mesh and plastering the mortar is slow, handmade work.",
           "Corrosion: if the mortar cover is too thin or cracks appear, the mesh can rust, especially near the sea and in humid climates.",
           "Curing: the mortar has to be kept moist for several days to reach its strength.",
           "Insulation: being so thin, it insulates little against heat. In the tropics it should be combined with ventilation, shade, green roofs, or other insulating layers.",
@@ -153,7 +153,7 @@ const posts: BlogPost[] = [
     },
     body: {
       es: [
-        { p: "La bioconstrucción es una forma de construir que prioriza materiales naturales, locales y poco procesados, y que cuida la salud de quienes habitan los espacios y del entorno. No es una técnica única, sino un conjunto de técnicas, muchas de ellas tradicionales, que hoy se combinan con conocimiento técnico contemporáneo." },
+        { p: "La bioconstrucción es una forma de construir que prioriza materiales naturales, locales y poco procesados, y que cuida tanto la salud de quienes habitan los espacios como el entorno. No es una técnica única, sino un conjunto de técnicas, muchas de ellas tradicionales, que hoy se combinan con conocimiento técnico contemporáneo." },
         { h2: "Materiales más comunes" },
         { ul: [
           "Tierra: adobe, tapial (tierra apisonada), bajareque (estructura de madera o carrizo rellena de barro) y técnicas de tierra moldeada.",

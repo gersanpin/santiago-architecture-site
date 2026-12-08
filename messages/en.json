@@ -1,7 +1,7 @@
 {
   "Meta": {
     "siteName": "Santiago Architecture",
-    "homeTitle": "Santiago Architecture — Organic Architecture & Design Studio",
+    "homeTitle": "Santiago Architecture — Organic Architecture Studio in Mexico & Costa Rica",
     "homeDescription": "Santiago Architecture is an international studio creating organic architecture integrated with landscape for residential, hospitality, and development projects.",
     "projectsTitle": "Architecture Projects",
     "projectsDescription": "Residential, tiny house, hospitality, resort, and masterplanning projects shaped by landscape, climate, and material.",
@@ -10,7 +10,7 @@
       "hospitality": "Hospitality Architecture Projects",
       "masterplan": "Masterplanning & Development Projects",
       "commercial": "Commercial & Other Architecture Projects",
-      "tinyLiving": "Tiny Living — Tiny House Architecture"
+      "tinyLiving": "Tiny Homes — Costa Rica & Spain"
     },
     "filterDescriptions": {
       "residential": "Residential architecture, villas, and houses shaped by landscape, climate, and material.",
@@ -375,14 +375,14 @@
     "home": "Home",
     "tulum": {
       "metaTitle": "Architect in Tulum — Santiago Architecture",
-      "metaDescription": "Architect Gerardo Santiago Pineda designs residences, villas, cabins, and developments in Tulum and the Yucatán Peninsula, with organic architecture integrated with the jungle.",
+      "metaDescription": "Architect Gerardo Santiago Pineda designs residences, villas, cabins, and developments in Tulum and across the Yucatán Peninsula, with organic architecture integrated with the jungle.",
       "eyebrow": "Tulum · Riviera Maya · Yucatán",
       "title": "Architect in Tulum",
-      "lead": "Santiago Architecture, the studio of architect Gerardo Santiago Pineda, designs residences, villas, cabins, masterplans, and developments in Tulum and the Yucatán Peninsula, with organic architecture integrated with the jungle and the coast.",
+      "lead": "Santiago Architecture, the studio of architect Gerardo Santiago Pineda, designs residences, villas, cabins, masterplans, and developments in Tulum and across the Yucatán Peninsula, with organic architecture integrated with the jungle and the coast.",
       "cta": "Tell us about your site",
       "introTitle": "Architecture for the jungle and coast of the Mexican Caribbean",
       "intro": [
-        "We have worked for years in Tulum, the Riviera Maya, and the Yucatán Peninsula, on projects of very different scales: residences, villas, cabins, residential buildings, masterplans, shopping centers, and real estate developments.",
+        "We have worked for years in Tulum and elsewhere on the Riviera Maya and the Yucatán Peninsula, on projects of very different scales: residences, villas, cabins, residential buildings, masterplans, shopping centers, and real estate developments.",
         "Every project starts from its site: the existing vegetation, shade, breeze, and tropical light. We work with regional materials —such as chukum, thatch, timber, and stone— and with curved geometries that blend into the landscape."
       ],
       "points": [
@@ -415,10 +415,10 @@
       ]
     },
     "costaRica": {
-      "metaTitle": "Architect in Costa Rica — Santiago Architecture",
-      "metaDescription": "Architect Gerardo Santiago Pineda designs villas, residences, prefabricated tiny homes, and hospitality projects in Costa Rica, with organic architecture integrated with the tropical landscape.",
+      "metaTitle": "Architects in Nosara, Costa Rica — Santiago Architecture",
+      "metaDescription": "Architecture and home design in Nosara, Costa Rica: eco-villages, villas, cabins, prefab tiny homes, masterplans, and hospitality projects, with organic architecture integrated with the tropical landscape.",
       "eyebrow": "Nosara · Costa Rica",
-      "title": "Architect in Costa Rica",
+      "title": "Architects in Costa Rica",
       "lead": "Santiago Architecture, the studio of architect Gerardo Santiago Pineda, designs eco-villages, villas, cabins, tiny homes, masterplans, and hospitality projects in Costa Rica, with organic architecture integrated with the tropical landscape.",
       "cta": "Tell us about your site",
       "introTitle": "Architecture for the Costa Rican tropics",
