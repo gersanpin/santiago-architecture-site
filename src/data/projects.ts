@@ -167,8 +167,8 @@ const projectsData: Project[] = [
       es: "Costa Rica",
     },
     description: {
-      en: "A compact one-bedroom home under a curved timber roof, designed as a modular system that can grow over time by adding more rooms.",
-      es: "Una vivienda compacta de una recámara bajo una cubierta de madera curva, diseñada como un sistema modular que puede crecer con el tiempo al añadir más habitaciones.",
+      en: "A compact one-bedroom home under a curved roof, designed as a modular system that can grow over time by adding more rooms.",
+      es: "Una vivienda compacta de una recámara bajo una cubierta curva, diseñada como un sistema modular que puede crecer con el tiempo al añadir más habitaciones.",
     },
     seoTitle: {
       en: "Tiny Home 1 Bedroom",
@@ -206,16 +206,16 @@ const projectsData: Project[] = [
       es: "Costa Rica",
     },
     description: {
-      en: "A prefabricated studio with a curved timber roof — the most compact unit in the series, sized for essential living.",
-      es: "Un estudio prefabricado con cubierta de madera curva — la unidad más compacta de la serie, dimensionada para lo esencial.",
+      en: "A prefabricated studio with a curved roof and a timber interior: the most compact unit in the series, sized for essential living.",
+      es: "Un estudio prefabricado con cubierta curva e interior de madera: la unidad más compacta de la serie, dimensionada para lo esencial.",
     },
     seoTitle: {
       en: "Tiny House Costa Rica",
       es: "Tiny House Costa Rica",
     },
     seoDescription: {
-      en: "Tiny House Costa Rica — compact prefabricated tiny house architecture: a compact studio with a curved timber roof.",
-      es: "Tiny House Costa Rica — arquitectura de tiny house prefabricada y compacta: un estudio compacto con cubierta de madera curva.",
+      en: "Tiny House Costa Rica — compact prefabricated tiny house architecture: a compact studio with a curved roof and a timber interior.",
+      es: "Tiny House Costa Rica — arquitectura de tiny house prefabricada y compacta: un estudio compacto con cubierta curva e interior de madera.",
     },
   },
   {
@@ -918,16 +918,16 @@ const projectsData: Project[] = [
       es: "México",
     },
     description: {
-      en: "A tropical residential building with curved balconies, a flowing timber-and-bamboo roof structure and vegetation integrated throughout its façades.",
-      es: "Un edificio residencial tropical con balcones curvos, una cubierta fluida de estructura de madera y bambú, y vegetación integrada en sus fachadas.",
+      en: "A tropical residential building with curved balconies, a flowing bamboo roof and vegetation integrated throughout its façades.",
+      es: "Un edificio residencial tropical con balcones curvos, una cubierta fluida de bambú y vegetación integrada en sus fachadas.",
     },
     seoTitle: {
       en: "Veleta Residential Building Tulum",
       es: "Edificio residencial Veleta Tulum",
     },
     seoDescription: {
-      en: "Veleta — tropical residential building in Tulum with curved balconies, a timber-and-bamboo roof and integrated vegetation.",
-      es: "Veleta — edificio residencial tropical en Tulum con balcones curvos, cubierta de madera y bambú, y vegetación integrada.",
+      en: "Veleta — tropical residential building in Tulum with curved balconies, a bamboo roof and integrated vegetation.",
+      es: "Veleta — edificio residencial tropical en Tulum con balcones curvos, cubierta de bambú y vegetación integrada.",
     },
   },
   {
