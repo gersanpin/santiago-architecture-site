@@ -101,6 +101,9 @@ export function buildSiteStructuredData(): JsonLd {
         url: `${siteConfig.url}/en/about`,
         knowsAbout: SPECIALTIES,
         worksFor: { "@id": organizationId },
+        ...(siteConfig.personProfiles.length
+          ? { sameAs: siteConfig.personProfiles }
+          : {}),
       },
     ],
   };

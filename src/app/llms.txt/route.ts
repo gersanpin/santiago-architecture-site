@@ -45,6 +45,8 @@ Projects in: ${countries.join(", ")}.
 - WhatsApp: ${siteConfig.whatsapp.display} (${siteConfig.whatsapp.url})
 - Contact form: ${url}/en/contact
 - Instagram: ${siteConfig.instagram.url}
+- Pinterest: https://www.pinterest.com/santiagoarchitecture/
+- Behance (portfolio of Gerardo Santiago): https://www.behance.net/gersantiago
 
 ## Pages
 

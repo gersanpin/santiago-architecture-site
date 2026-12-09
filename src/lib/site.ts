@@ -16,7 +16,9 @@ export const siteConfig = {
    * ArchDaily, Google Business…). Search engines and AI assistants use these
    * links to confirm it is the same studio everywhere. Add full URLs here.
    */
-  otherProfiles: [] as string[],
+  otherProfiles: ["https://www.pinterest.com/santiagoarchitecture/"] as string[],
+  /** Gerardo's own public profiles (linked to him as a person). */
+  personProfiles: ["https://www.behance.net/gersantiago"] as string[],
   /** Public WhatsApp number, with country code. */
   whatsapp: {
     display: "+52 55 8335 8297",
