@@ -126,6 +126,12 @@
   margin-top: 0.6rem;
 }
 
+.body .projects a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .cta {
   margin-top: 4rem;
   padding-top: 2.5rem;

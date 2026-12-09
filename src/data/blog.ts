@@ -8,7 +8,9 @@ import { blogSlugs, type BlogPostId } from "@/lib/blog-slugs";
 export type BlogBlock =
   | { h2: string }
   | { p: string }
-  | { ul: string[] };
+  | { ul: string[] }
+  /** Links to the studio's own projects, by slug (src/data/projects.ts). */
+  | { projects: string[] };
 
 export type BlogPost = {
   id: BlogPostId;
@@ -197,6 +199,9 @@ const posts: BlogPost[] = [
         ] },
         { h2: "Cuándo tiene sentido" },
         { p: "El ferrocemento tiene sentido cuando la forma es protagonista: cubiertas curvas, cúpulas, muros escultóricos o elementos que se integran al terreno. Bien diseñado y bien ejecutado, permite que la geometría de un proyecto responda al paisaje sin multiplicar el material." },
+        { h2: "Proyectos de Santiago Architecture en ferrocemento" },
+        { p: "En Santiago Architecture hemos diseñado varios proyectos en ferrocemento: una casa de playa en Yucatán, una casa en la selva de Tulum, una villa en la selva de Costa Rica, pabellones de retiro, un restaurante en Nosara y el acceso a un fraccionamiento en Tulum. En todos, el ferrocemento permite que las cubiertas y los muros sigan formas curvas que responden al paisaje." },
+        { projects: ["casa-sisal", "jungle-house-tulum", "villa-nosara", "sensual-sanctuary", "el-eden-tulum", "restaurante-nosara"] },
       ],
       en: [
         { p: "Ferrocement is one of the most interesting techniques for anyone looking for curved architecture. With thin layers of mortar and wire mesh you can build shells, domes, undulating walls, and roofs that would be very difficult or expensive with other systems." },
@@ -221,6 +226,9 @@ const posts: BlogPost[] = [
         ] },
         { h2: "When it makes sense" },
         { p: "Ferrocement makes sense when form is the protagonist: curved roofs, domes, sculptural walls, or elements that merge with the ground. Well designed and well built, it lets a project's geometry respond to the landscape without multiplying the material." },
+        { h2: "Santiago Architecture's ferrocement projects" },
+        { p: "At Santiago Architecture we have designed several projects in ferrocement: a beach house in Yucatán, a jungle house in Tulum, a jungle villa in Costa Rica, retreat pavilions, a restaurant in Nosara, and the entrance to a residential development in Tulum. In each of them, ferrocement lets the roofs and walls follow curved forms that respond to the landscape." },
+        { projects: ["casa-sisal", "jungle-house-tulum", "villa-nosara", "sensual-sanctuary", "el-eden-tulum", "restaurante-nosara"] },
       ],
     },
   },
@@ -542,7 +550,13 @@ export function getBlogSlug(id: BlogPostId, locale: Locale): string {
 export function getReadingMinutes(post: BlogPost, locale: Locale): number {
   const words = post.body[locale]
     .map((block) =>
-      "ul" in block ? block.ul.join(" ") : "h2" in block ? block.h2 : block.p,
+      "ul" in block
+        ? block.ul.join(" ")
+        : "h2" in block
+          ? block.h2
+          : "p" in block
+            ? block.p
+            : "",
     )
     .join(" ")
     .split(/\s+/).length;

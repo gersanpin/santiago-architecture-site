@@ -11,6 +11,11 @@ import {
   getBlogSlug,
   getReadingMinutes,
 } from "@/data/blog";
+import {
+  formatPlace,
+  getLocalized,
+  getProjectBySlug,
+} from "@/data/projects";
 import { blogSlugs, getBlogPostId } from "@/lib/blog-slugs";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -124,6 +129,23 @@ export default async function BlogPostPage({ params }: Props) {
                 {block.ul.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
+              </ul>
+            );
+          if ("projects" in block)
+            return (
+              <ul key={index} className={styles.projects}>
+                {block.projects.flatMap((projectSlug) => {
+                  const project = getProjectBySlug(projectSlug);
+                  if (!project) return [];
+                  return [
+                    <li key={projectSlug}>
+                      <Link href={`/projects/${projectSlug}`}>
+                        {getLocalized(project.name, lang)}
+                      </Link>{" "}
+                      · {formatPlace(project, lang)}
+                    </li>,
+                  ];
+                })}
               </ul>
             );
           return <p key={index}>{block.p}</p>;
