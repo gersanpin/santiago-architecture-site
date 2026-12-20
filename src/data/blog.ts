@@ -35,6 +35,10 @@ const posts: BlogPost[] = [
       es: "Lo que conviene revisar antes de comprar un terreno o diseñar una casa en Nosara: uso de suelo, disponibilidad de agua, zona marítimo terrestre, reglas del Refugio de Ostional, permisos y clima.",
       en: "What to check before buying land or designing a home in Nosara: land use, water availability, the maritime-terrestrial zone, the Ostional refuge rules, permits, and climate.",
     },
+    seoTitle: {
+      es: "Construir una casa en Nosara: terreno, agua y permisos",
+      en: "Building a home in Nosara, Costa Rica: land, water, permits",
+    },
     body: {
       es: [
         { p: "Nosara, en la costa pacífica de la península de Nicoya, en Guanacaste, se ha convertido en uno de los lugares de Costa Rica donde más personas quieren construir una casa. Sus playas, su bosque y su ritmo tranquilo son justamente lo que lo hace valioso, y también la razón por la que construir ahí requiere más planeación que en otros lugares. Estos son los puntos que conviene revisar antes de comprar un terreno o empezar un diseño." },
@@ -178,8 +182,12 @@ const posts: BlogPost[] = [
       en: "Ferrocement: building organic forms with very little material",
     },
     description: {
-      es: "Qué es el ferrocemento, su historia, por qué permite cubiertas y muros curvos muy delgados, y sus ventajas y límites en climas tropicales.",
-      en: "What ferrocement is, its history, why it allows very thin curved roofs and walls, and its advantages and limits in tropical climates.",
+      es: "Qué es el ferrocemento: un sistema constructivo de mortero y malla metálica para cubiertas, cúpulas y muros curvos muy delgados. Su historia, ventajas y límites.",
+      en: "What ferrocement is: a building system of mortar and steel mesh for very thin curved roofs, domes, and walls. Its history, advantages, and limits in the tropics.",
+    },
+    seoTitle: {
+      es: "Ferrocemento: qué es, cómo se construye, ventajas y límites",
+      en: "Ferrocement: what it is, how it is built, pros and cons",
     },
     body: {
       es: [
@@ -246,8 +254,12 @@ const posts: BlogPost[] = [
       en: "Natural building: what it is and which materials it uses",
     },
     description: {
-      es: "Una introducción a la bioconstrucción: tierra, madera, cal, piedra y fibras naturales, sus ventajas, sus retos y cómo adaptarla a climas cálidos y húmedos.",
-      en: "An introduction to natural building: earth, timber, lime, stone, and natural fibers, their benefits and challenges, and how to adapt them to hot, humid climates.",
+      es: "Qué es la bioconstrucción y qué materiales usa: tierra (adobe, tapial, bajareque), madera, bambú, piedra y cal. Sus ventajas, sus retos y cómo adaptarla al trópico.",
+      en: "What natural building is and which materials it uses: earth (adobe, rammed earth, cob), timber, bamboo, stone, and lime. Its benefits, challenges, and use in the tropics.",
+    },
+    seoTitle: {
+      es: "Bioconstrucción: qué es, materiales, ventajas y retos",
+      en: "Natural building: materials, techniques, pros and cons",
     },
     body: {
       es: [
@@ -318,8 +330,12 @@ const posts: BlogPost[] = [
       en: "How to design an eco-village: keys to the masterplan",
     },
     description: {
-      es: "Qué es una ecoaldea y qué decisiones de diseño importan desde el principio: terreno, agua, energía, densidad, espacios comunes, movilidad y crecimiento por etapas.",
-      en: "What an eco-village is and which design decisions matter from the start: land, water, energy, density, shared spaces, mobility, and phased growth.",
+      es: "Cómo diseñar una ecoaldea paso a paso: terreno, agua y energía, densidad, espacios comunes, movilidad, forma legal y crecimiento por etapas del plan maestro.",
+      en: "How to design an eco-village step by step: land, water and energy, density, shared spaces, mobility, legal structure, and phased growth of the masterplan.",
+    },
+    seoTitle: {
+      es: "Cómo diseñar una ecoaldea: guía del plan maestro",
+      en: "Eco-village design: how to plan an ecovillage masterplan",
     },
     body: {
       es: [
@@ -440,8 +456,12 @@ const posts: BlogPost[] = [
       en: "Building in the jungle: what to consider before designing",
     },
     description: {
-      es: "Lo que conviene estudiar antes de diseñar una casa o un proyecto en la selva: terreno, árboles, agua, clima, humedad, insectos, huracanes y mantenimiento.",
-      en: "What to study before designing a home or project in the jungle: land, trees, water, climate, humidity, insects, hurricanes, and maintenance.",
+      es: "Siete claves para diseñar una casa en la selva: estudiar el sitio, conservar los árboles, el agua, la sombra y la ventilación, los materiales, los huracanes y el mantenimiento.",
+      en: "Seven keys to designing a home in the jungle: studying the site, keeping the trees, water, shade and ventilation, durable materials, hurricanes, and maintenance.",
+    },
+    seoTitle: {
+      es: "Construir en la selva: 7 claves antes de diseñar tu casa",
+      en: "Building in the jungle: 7 things to know before designing",
     },
     body: {
       es: [
@@ -506,6 +526,10 @@ const posts: BlogPost[] = [
     description: {
       es: "Ventajas de las tiny homes prefabricadas, cómo se transportan e instalan, cimentación, servicios, permisos y cómo diseñarlas para que puedan crecer.",
       en: "The advantages of prefab tiny homes, how they are transported and installed, foundations, utilities, permits, and how to design them so they can grow.",
+    },
+    seoTitle: {
+      es: "Tiny homes prefabricadas: transporte, cimentación y permisos",
+      en: "Prefab tiny homes: transport, foundations, and permits",
     },
     body: {
       es: [
