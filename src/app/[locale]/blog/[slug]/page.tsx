@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: Props) {
   const metadata = buildMetadata({
     locale: lang,
     pathname,
-    title: post.title[lang],
+    title: post.seoTitle?.[lang] ?? post.title[lang],
     description: post.description[lang],
   });
   const absolute = (path: string) => `${siteConfig.url}${path}`;

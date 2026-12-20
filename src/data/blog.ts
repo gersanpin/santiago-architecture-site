@@ -17,6 +17,8 @@ export type BlogPost = {
   /** ISO date, YYYY-MM-DD. */
   date: string;
   title: Record<Locale, string>;
+  /** Title shown in Google results, when it should differ from the page heading. */
+  seoTitle?: Record<Locale, string>;
   description: Record<Locale, string>;
   body: Record<Locale, BlogBlock[]>;
 };
@@ -114,8 +116,12 @@ const posts: BlogPost[] = [
       en: "What is chukum: the Maya finish that defines Tulum's architecture",
     },
     description: {
-      es: "Qué es el chukum, cómo se prepara, dónde se usa, sus ventajas y lo que conviene saber antes de elegirlo para muros, pisos o albercas.",
-      en: "What chukum is, how it is made, where it is used, its advantages, and what to know before choosing it for walls, floors, or pools.",
+      es: "El chukum es un acabado maya de cal y resina de un árbol de Yucatán. Cómo se prepara, sus ventajas, sus cuidados y dónde usarlo: muros, pisos y albercas.",
+      en: "Chukum is a Maya finish made with lime and the resin of a Yucatán tree. How it is made, its pros and cons, and where to use it: walls, floors, and pools.",
+    },
+    seoTitle: {
+      es: "Chukum: qué es, cómo se prepara y dónde usarlo",
+      en: "Chukum: what it is, how it is made, and where to use it",
     },
     body: {
       es: [
@@ -372,8 +378,12 @@ const posts: BlogPost[] = [
       en: "What is organic architecture",
     },
     description: {
-      es: "El origen de la arquitectura orgánica, sus principios y algunos de sus referentes, de Frank Lloyd Wright a Javier Senosiain, y qué significa hoy en climas tropicales.",
-      en: "The origins of organic architecture, its principles, and some of its references, from Frank Lloyd Wright to Javier Senosiain, and what it means today in tropical climates.",
+      es: "Qué es la arquitectura orgánica (organic architecture): sus principios y referentes, de Frank Lloyd Wright y Gaudí a Javier Senosiain, y cómo se aplica en el trópico.",
+      en: "What organic architecture means: its principles and key architects, from Frank Lloyd Wright and Gaudí to Javier Senosiain, and why it suits tropical climates.",
+    },
+    seoTitle: {
+      es: "Arquitectura orgánica: qué es, principios y referentes",
+      en: "Organic architecture: meaning, principles, and key architects",
     },
     body: {
       es: [
