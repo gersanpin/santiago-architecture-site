@@ -126,12 +126,12 @@ const projectsData: Project[] = [
       es: "Un refugio prefabricado de dos niveles con cubiertas curvas y madera cálida, transportado en dos módulos —superior e inferior— y ensamblado en sitio.",
     },
     seoTitle: {
-      en: "Tiny Home Costa Rica",
-      es: "Tiny Home Costa Rica",
+      en: "Two-level prefab tiny home in Costa Rica",
+      es: "Tiny home prefabricada de dos niveles en Costa Rica",
     },
     seoDescription: {
-      en: "Tiny Home Costa Rica — tiny house architecture for a two-level prefabricated retreat transported in two modules and assembled on site.",
-      es: "Tiny Home Costa Rica — arquitectura de tiny house para un refugio prefabricado de dos niveles transportado en dos módulos y ensamblado en sitio.",
+      en: "A two-level prefabricated retreat with curved roofs and warm wood, transported in two modules and assembled on site. Designed by Santiago Architecture.",
+      es: "Refugio prefabricado de dos niveles con cubiertas curvas y madera cálida, transportado en dos módulos y ensamblado en sitio. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -171,12 +171,12 @@ const projectsData: Project[] = [
       es: "Una vivienda compacta de una recámara bajo una cubierta curva, diseñada como un sistema modular que puede crecer con el tiempo al añadir más habitaciones.",
     },
     seoTitle: {
-      en: "Tiny Home 1 Bedroom",
-      es: "Tiny Home 1 Bedroom",
+      en: "Modular one-bedroom tiny home in Costa Rica",
+      es: "Tiny home modular de una recámara en Costa Rica",
     },
     seoDescription: {
-      en: "Tiny Home 1 Bedroom — compact modular home and tiny house design, planned to grow by adding rooms over time.",
-      es: "Tiny Home 1 Bedroom — vivienda modular compacta y tiny house, pensada para crecer al añadir habitaciones con el tiempo.",
+      en: "A compact one-bedroom home under a curved roof, designed as a modular system that grows by adding rooms. Designed by Santiago Architecture.",
+      es: "Vivienda compacta de una recámara bajo una cubierta curva, diseñada como sistema modular que crece al añadir habitaciones. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -210,12 +210,12 @@ const projectsData: Project[] = [
       es: "Un estudio prefabricado con cubierta curva e interior de madera: la unidad más compacta de la serie, dimensionada para lo esencial.",
     },
     seoTitle: {
-      en: "Tiny House Costa Rica",
-      es: "Tiny House Costa Rica",
+      en: "Prefab studio tiny house in Costa Rica",
+      es: "Tiny house prefabricada tipo estudio en Costa Rica",
     },
     seoDescription: {
-      en: "Tiny House Costa Rica — compact prefabricated tiny house architecture: a compact studio with a curved roof and a timber interior.",
-      es: "Tiny House Costa Rica — arquitectura de tiny house prefabricada y compacta: un estudio compacto con cubierta curva e interior de madera.",
+      en: "A prefabricated studio with a curved roof and timber interior: the most compact unit in the series, sized for essential living. Designed by Santiago Architecture.",
+      es: "Estudio prefabricado con cubierta curva e interior de madera: la unidad más compacta de la serie, pensada para lo esencial. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -264,12 +264,12 @@ const projectsData: Project[] = [
       es: "Diseño de fachada",
     },
     seoTitle: {
-      en: "Casa Manglar",
-      es: "Casa Manglar",
+      en: "Residential façade design in Cancún — Casa Manglar",
+      es: "Diseño de fachada residencial en Cancún — Casa Manglar",
     },
     seoDescription: {
-      en: "Casa Manglar in Cancún — façade design by Santiago Architecture; project by Carlo Ávila.",
-      es: "Casa Manglar en Cancún — diseño de fachada por Santiago Architecture; proyecto de Carlo Ávila.",
+      en: "Façade for a residential project in Cancún: a continuous skin of curved balconies, vegetation and horizontal layers. Project by Carlo Ávila; façade by Santiago Architecture.",
+      es: "Fachada para un proyecto residencial en Cancún: una envolvente continua de balcones curvos, vegetación y capas horizontales. Proyecto de Carlo Ávila; fachada por Santiago Architecture.",
     },
   },
   {
@@ -312,12 +312,12 @@ const projectsData: Project[] = [
       es: "Remodelación de acceso",
     },
     seoTitle: {
-      en: "El Edén Tulum",
-      es: "El Edén Tulum",
+      en: "Residential development entrance in Tulum — El Edén",
+      es: "Remodelación del acceso a un fraccionamiento en Tulum",
     },
     seoDescription: {
-      en: "El Edén Tulum — remodeling of the access to a residential development in Tulum.",
-      es: "El Edén Tulum — remodelación del acceso a un fraccionamiento en Tulum.",
+      en: "Remodeling of the entrance to El Edén, a residential development in Tulum, with curved canopies, stone walls and water as the threshold to the site. By Santiago Architecture.",
+      es: "Nuevo acceso para El Edén, un fraccionamiento en Tulum, con cubiertas curvas, muros de piedra y agua como umbral entre la calle y el predio. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -358,12 +358,12 @@ const projectsData: Project[] = [
       es: "Conceptualización del plan maestro",
     },
     seoTitle: {
-      en: "Aldea Uh May",
-      es: "Aldea Uh May",
+      en: "8-hectare jungle masterplan in Uh May, Mexico",
+      es: "Plan maestro de 8 hectáreas en la selva — Aldea Uh May",
     },
     seoDescription: {
-      en: "Aldea Uh May — collaborative conceptualization of an eight-hectare masterplan within retained jungle canopy.",
-      es: "Aldea Uh May — colaboración en la conceptualización de un plan maestro de ocho hectáreas dentro del dosel de la selva conservado.",
+      en: "Collaboration on the concept for an eight-hectare masterplan in Uh May: white volumes with green roofs set within the retained jungle canopy.",
+      es: "Colaboración en la conceptualización de un plan maestro de ocho hectáreas en Uh May: volúmenes blancos con cubiertas verdes dentro de la selva conservada.",
     },
   },
   {
@@ -405,12 +405,12 @@ const projectsData: Project[] = [
       es: "Una residencia frente al mar definida por volúmenes blancos esculpidos, muros curvos y una sala hundida, con espacios interior-exterior abiertos a la brisa y una relación continua con la costa de Yucatán.",
     },
     seoTitle: {
-      en: "Casa Sisal",
-      es: "Casa Sisal",
+      en: "Beachfront house in Sisal, Yucatán — Casa Sisal",
+      es: "Casa frente al mar en Sisal, Yucatán — Casa Sisal",
     },
     seoDescription: {
-      en: "Casa Sisal — beachfront residential architecture on the Yucatán coast.",
-      es: "Casa Sisal — arquitectura residencial frente al mar en la costa de Yucatán.",
+      en: "A beachfront residence with sculpted white volumes, curved walls, a sunken living area and rooms open to the Yucatán sea breeze. Designed by Santiago Architecture.",
+      es: "Residencia frente al mar con volúmenes blancos esculpidos, muros curvos, sala hundida y espacios abiertos a la brisa de la costa de Yucatán. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -445,12 +445,12 @@ const projectsData: Project[] = [
       es: "Un pabellón definido por una envolvente celular blanca, geometrías curvas y celosías de madera que filtran la luz y construyen un recinto espacial distintivo.",
     },
     seoTitle: {
-      en: "Hexodome Cancún",
-      es: "Hexodome Cancún",
+      en: "Pavilion with a cellular shell in Cancún — Hexodome",
+      es: "Pabellón con envolvente celular en Cancún — Hexodome",
     },
     seoDescription: {
-      en: "Hexodome Cancún — pavilion with a cellular shell and timber screens.",
-      es: "Hexodome Cancún — pabellón con envolvente celular y celosías de madera.",
+      en: "A pavilion with a white cellular shell, curved geometry and timber screens that filter the light. Designed by Santiago Architecture in Cancún.",
+      es: "Pabellón con una envolvente celular blanca, geometrías curvas y celosías de madera que filtran la luz. Diseño de Santiago Architecture en Cancún.",
     },
   },
   {
@@ -487,12 +487,12 @@ const projectsData: Project[] = [
       es: "Una tiny home definida por un cascarón blanco curvo, diseñada para ser remolcada por un automóvil y trasladada a otro lugar.",
     },
     seoTitle: {
-      en: "Tiny Home Spain",
-      es: "Tiny Home Spain",
+      en: "Towable tiny home with a curved shell in Spain",
+      es: "Tiny home remolcable con cascarón curvo en España",
     },
     seoDescription: {
-      en: "Tiny Home Spain — compact tiny house architecture for a towable dwelling with a curved white shell.",
-      es: "Tiny Home Spain — arquitectura de tiny house compacta para una vivienda remolcable con cascarón blanco curvo.",
+      en: "A tiny home with a curved white shell, designed to be towed by car and moved to a new site. Designed by Santiago Architecture.",
+      es: "Tiny home con un cascarón blanco curvo, diseñada para remolcarse con un automóvil y trasladarse a otro lugar. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -524,12 +524,12 @@ const projectsData: Project[] = [
       es: "Una residencia tropical sostenible construida con materiales locales —piedra, adobe, paja de palma y madera—, con pasarelas elevadas que conectan sus espacios habitables a través del sitio.",
     },
     seoTitle: {
-      en: "Casa Nosara",
-      es: "Casa Nosara",
+      en: "Sustainable stone, adobe and palm house in Nosara",
+      es: "Casa sostenible de piedra, adobe y palma en Nosara",
     },
     seoDescription: {
-      en: "Casa Nosara — sustainable tropical residence built with local stone, adobe, palm thatch and wood.",
-      es: "Casa Nosara — residencia tropical sostenible construida con piedra, adobe, paja de palma y madera locales.",
+      en: "A tropical residence in Nosara, Costa Rica, built with local stone, adobe, palm thatch and wood, with elevated walkways between its spaces. Designed by Santiago Architecture.",
+      es: "Residencia tropical en Nosara, Costa Rica, construida con piedra, adobe, paja de palma y madera locales, con pasarelas elevadas entre sus espacios. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -559,12 +559,12 @@ const projectsData: Project[] = [
       es: "Un pabellón para restaurante definido por geometrías curvas, celosías de madera y espacios abiertos que responden al clima tropical de Nosara.",
     },
     seoTitle: {
-      en: "Restaurante Nosara",
-      es: "Restaurante Nosara",
+      en: "Curved restaurant pavilion in Nosara, Costa Rica",
+      es: "Restaurante de geometrías curvas en Nosara, Costa Rica",
     },
     seoDescription: {
-      en: "Restaurante Nosara — restaurant pavilion with curved geometry in Costa Rica.",
-      es: "Restaurante Nosara — pabellón para restaurante con geometrías curvas en Costa Rica.",
+      en: "A restaurant pavilion with curved geometry, timber screens and open-air spaces designed for Nosara's tropical climate. Designed by Santiago Architecture.",
+      es: "Pabellón para restaurante con geometrías curvas, celosías de madera y espacios al aire libre pensados para el clima tropical de Nosara. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -603,12 +603,12 @@ const projectsData: Project[] = [
       es: "Una villa en la selva compuesta por volúmenes esculpidos en tonos tierra, espacios abiertos y árboles existentes que atraviesan la arquitectura.",
     },
     seoTitle: {
-      en: "Villa Nosara",
-      es: "Villa Nosara",
+      en: "Jungle villa in Nosara, Costa Rica — Villa Nosara",
+      es: "Villa en la selva de Nosara, Costa Rica — Villa Nosara",
     },
     seoDescription: {
-      en: "Villa Nosara — jungle villa with sculpted earth-toned volumes in Costa Rica.",
-      es: "Villa Nosara — villa en la selva con volúmenes esculpidos en tonos tierra en Costa Rica.",
+      en: "A jungle villa with sculpted earth-toned volumes, open living spaces and existing trees rising through the architecture. Designed by Santiago Architecture.",
+      es: "Villa en la selva con volúmenes esculpidos en tonos tierra, espacios abiertos y árboles existentes que atraviesan la arquitectura. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -666,12 +666,12 @@ const projectsData: Project[] = [
       url: "https://www.archdaily.com/es/889449/mountain-nazca-mar-arquitectos-plus-xamploo",
     },
     seoTitle: {
-      en: "Mountain Nazca Offices",
-      es: "Mountain Nazca Offices",
+      en: "Screwless prefab office furniture in Mexico City",
+      es: "Mobiliario prefabricado sin tornillos para oficinas en CDMX",
     },
     seoDescription: {
-      en: "Mountain Nazca Offices — prefabricated furniture designed for assembly without screws or glue.",
-      es: "Mountain Nazca Offices — mobiliario prefabricado diseñado para armarse sin tornillos ni pegamento.",
+      en: "Plywood furniture designed and prefabricated for the Mountain Nazca offices, assembled through joinery alone, without screws or glue. By Santiago Architecture.",
+      es: "Mobiliario de madera contrachapada diseñado y fabricado fuera de sitio para las oficinas de Mountain Nazca, armado solo con ensambles, sin tornillos ni pegamento.",
     },
   },
   {
@@ -710,12 +710,12 @@ const projectsData: Project[] = [
       es: "Un refugio compacto de cubierta de paja definido por un entramado expresivo de madera, piedra, vidrio y geometrías curvas, en relación cercana con el dosel tropical.",
     },
     seoTitle: {
-      en: "Cabin Tulum",
-      es: "Cabin Tulum",
+      en: "Thatched-roof jungle cabin in Tulum",
+      es: "Cabaña con techo de paja en la selva de Tulum",
     },
     seoDescription: {
-      en: "Cabin Tulum — compact residential design: a thatched retreat with an expressive timber framework.",
-      es: "Cabin Tulum — diseño residencial compacto: un refugio de cubierta de paja con entramado expresivo de madera.",
+      en: "A compact thatched retreat with an expressive timber frame, stone, glass and curved geometry, set close to the Tulum jungle canopy. Designed by Santiago Architecture.",
+      es: "Refugio compacto con cubierta de paja, entramado de madera, piedra, vidrio y geometrías curvas, en relación cercana con la selva de Tulum. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -754,12 +754,12 @@ const projectsData: Project[] = [
       es: "Un eco-resort de bambú compuesto por pabellones elevados, cubiertas tejidas y piscinas en terrazas distribuidas a través del paisaje balinés.",
     },
     seoTitle: {
-      en: "Bali Resort",
-      es: "Bali Resort",
+      en: "Bamboo eco-resort in Bali, Indonesia",
+      es: "Eco-resort de bambú en Bali, Indonesia",
     },
     seoDescription: {
-      en: "Bali Resort — bamboo eco-resort of elevated pavilions in Indonesia.",
-      es: "Bali Resort — eco-resort de bambú con pabellones elevados en Indonesia.",
+      en: "A bamboo eco-resort of elevated pavilions, woven canopies and terraced pools spread across the Balinese landscape. Designed by Santiago Architecture.",
+      es: "Eco-resort de bambú con pabellones elevados, cubiertas tejidas y piscinas en terrazas a través del paisaje de Bali. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -799,12 +799,12 @@ const projectsData: Project[] = [
       es: "En colaboración con Christopher Landeros.",
     },
     seoTitle: {
-      en: "Costa Rica Spa | Jungle Architecture",
-      es: "Costa Rica Spa | Arquitectura en la selva",
+      en: "Jungle spa in Costa Rica based on sacred geometry",
+      es: "Spa en la selva de Costa Rica con geometría sagrada",
     },
     seoDescription: {
-      en: "Costa Rica Spa — a curved multi-level spa based on sacred geometry, with terraces, pools and pathways immersed in the jungle landscape.",
-      es: "Costa Rica Spa — un spa curvo de varios niveles basado en geometría sagrada, con terrazas, piscinas y recorridos inmersos en el paisaje de la selva.",
+      en: "A curved, multi-level spa in the Costa Rican jungle based on sacred geometry, with terraces, pools and pathways woven into the landscape. With Christopher Landeros.",
+      es: "Spa curvo de varios niveles en la selva de Costa Rica, basado en geometría sagrada, con terrazas, piscinas y recorridos integrados al paisaje. Con Christopher Landeros.",
     },
   },
   {
@@ -848,12 +848,12 @@ const projectsData: Project[] = [
       es: "Diseño conceptual de fachada",
     },
     seoTitle: {
-      en: "Punta Cana",
-      es: "Punta Cana",
+      en: "Residential building façade concept in Punta Cana",
+      es: "Fachada para edificio residencial en Punta Cana",
     },
     seoDescription: {
-      en: "Punta Cana — conceptual façade design for a residential building, in collaboration with architect Miguel Braun.",
-      es: "Punta Cana — diseño conceptual de fachada para un edificio residencial, en colaboración con el arquitecto Miguel Braun.",
+      en: "Conceptual façade design for a residential building in Punta Cana, Dominican Republic, in collaboration with architect Miguel Braun.",
+      es: "Diseño conceptual de fachada para un edificio residencial en Punta Cana, República Dominicana, en colaboración con el arquitecto Miguel Braun.",
     },
   },
   {
@@ -885,12 +885,12 @@ const projectsData: Project[] = [
       es: "Una villa en Tulum definida por volúmenes blancos fluidos, amplios vanos arqueados y vegetación tropical integrada en sus fachadas.",
     },
     seoTitle: {
-      en: "Awen Villa Tulum",
-      es: "Villa Awen Tulum",
+      en: "Tulum villa with white volumes and arches — Awen",
+      es: "Villa en Tulum con arcos y volúmenes blancos — Awen",
     },
     seoDescription: {
-      en: "Awen — a villa in Tulum with flowing white volumes, arched openings and integrated tropical vegetation.",
-      es: "Awen — villa en Tulum con volúmenes blancos fluidos, vanos arqueados y vegetación tropical integrada.",
+      en: "A villa in Tulum with flowing white volumes, generous arched openings and tropical vegetation across its façades. Designed by Santiago Architecture.",
+      es: "Villa en Tulum con volúmenes blancos fluidos, amplios vanos arqueados y vegetación tropical integrada en sus fachadas. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -922,12 +922,12 @@ const projectsData: Project[] = [
       es: "Un edificio residencial tropical con balcones curvos, una cubierta fluida de bambú y vegetación integrada en sus fachadas.",
     },
     seoTitle: {
-      en: "Veleta Residential Building Tulum",
-      es: "Edificio residencial Veleta Tulum",
+      en: "Residential building with a bamboo roof in Tulum — Veleta",
+      es: "Edificio residencial con techo de bambú en Tulum — Veleta",
     },
     seoDescription: {
-      en: "Veleta — tropical residential building in Tulum with curved balconies, a bamboo roof and integrated vegetation.",
-      es: "Veleta — edificio residencial tropical en Tulum con balcones curvos, cubierta de bambú y vegetación integrada.",
+      en: "A tropical residential building in Tulum with curved balconies, a flowing bamboo roof and vegetation across its façades. Designed by Santiago Architecture.",
+      es: "Edificio residencial tropical en Tulum con balcones curvos, una cubierta fluida de bambú y vegetación integrada en sus fachadas. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -960,12 +960,12 @@ const projectsData: Project[] = [
       es: "Un santuario de pabellones orgánicos integrado en un paisaje tropical montañoso, con cubiertas ligeras y unidades íntimas.",
     },
     seoTitle: {
-      en: "Sensual Sanctuary | Costa Rica",
-      es: "Sensual Sanctuary | Costa Rica",
+      en: "Organic pavilion sanctuary in Costa Rica",
+      es: "Santuario de pabellones orgánicos en Costa Rica",
     },
     seoDescription: {
-      en: "Sensual Sanctuary — organic pavilions with lightweight roofs and intimate units in a mountainous tropical landscape.",
-      es: "Sensual Sanctuary — pabellones orgánicos con cubiertas ligeras y unidades íntimas en un paisaje tropical montañoso.",
+      en: "A sanctuary of organic pavilions with lightweight roofs and intimate units, set in a mountainous tropical landscape in Costa Rica. Designed by Santiago Architecture.",
+      es: "Santuario de pabellones orgánicos con cubiertas ligeras y unidades íntimas, integrado en un paisaje tropical de montaña en Costa Rica. Diseño de Santiago Architecture.",
     },
   },
   {
@@ -1017,12 +1017,12 @@ const projectsData: Project[] = [
       es: "Una residencia definida por acabados de chukum y geometrías suaves, organizada alrededor de patios sombreados y vegetación tropical en Tulum.",
     },
     seoTitle: {
-      en: "Jungle House Tulum",
-      es: "Jungle House Tulum",
+      en: "Jungle house in Tulum with chukum finishes",
+      es: "Casa en la selva de Tulum con chukum — Jungle House",
     },
     seoDescription: {
-      en: "Jungle House Tulum — residence with chukum finishes and soft geometries.",
-      es: "Jungle House Tulum — residencia con acabados de chukum y geometrías suaves.",
+      en: "A residence in Tulum with chukum finishes and soft geometries, set around shaded courtyards and tropical vegetation. Designed by Santiago Architecture.",
+      es: "Residencia en Tulum con acabados de chukum y geometrías suaves, organizada alrededor de patios sombreados y vegetación tropical. Diseño de Santiago Architecture.",
     },
   },
 ];

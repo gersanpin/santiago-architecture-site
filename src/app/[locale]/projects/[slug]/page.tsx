@@ -8,7 +8,6 @@ import {
   formatProjectFacts,
   getNextProject,
   getProjectBySlug,
-  getProjectSeoType,
   projects,
   type LocaleCode,
 } from "@/data/projects";
@@ -44,20 +43,12 @@ export async function generateMetadata({ params }: Props) {
   const lang = locale as LocaleCode;
   const name = getLocalized(project.name, lang);
   const place = formatPlace(project, lang);
-  const t = await getTranslations({ locale, namespace: "Projects" });
+  // The search title already names the kind of project and its place.
   const seoTitle = getLocalized(project.seoTitle, lang);
-  const seoType = t(`seoTypes.${getProjectSeoType(project)}`);
-  // Add the place ("… in Nosara, Costa Rica") so searches like
-  // "architecture in Nosara" match, unless the title already names it.
-  const country = getLocalized(project.country, lang).trim();
-  const inPlace =
-    place && !(country && seoTitle.includes(country))
-      ? ` ${lang === "es" ? "en" : "in"} ${place}`
-      : "";
   return buildMetadata({
     locale: locale as Locale,
     pathname: `/${locale}/projects/${slug}`,
-    title: `${seoTitle} — ${seoType}${inPlace}`,
+    title: seoTitle,
     description: getLocalized(project.seoDescription, lang),
     image: project.images[0] ?? null,
     imageAlt: place ? `${name} — ${place}` : name,
